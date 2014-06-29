@@ -39,12 +39,14 @@ Now the file is committed to the HEAD, but not in the remote repository yet.
 ### Push
 
 To send those changes to your remote repository:
+
     mac - ~ $  git push origin master
 
 Change master to whatever branch you want to push your changes to. 
 
 ### Pull
 To update your local repository to the newest commit:
+
     mac - ~ $  git pull
 
 ### Tags & Releases - git
