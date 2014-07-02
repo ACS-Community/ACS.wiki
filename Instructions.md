@@ -86,4 +86,5 @@ To `git clone` including submodules directly:
 ### Pull latest of all submodules
 To pull the latest version of each submodules:
 
-    mac - ~ $  git submodule foreach "(git checkout master; git pull)&"
+    mac - ~ $  git submodule foreach git pull origin master
+    mac - ~ $  git commit -am "Pulled down update to ..."
