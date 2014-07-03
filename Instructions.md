@@ -3,7 +3,7 @@
 Sign up in github -> Edit your profile -> SSH Keys -> Add SSH Key (Upload your public SSH key).
 
 ### Create
-You can create repositories in your own account, or in an organization that you are member. In this case we have created the ACS repository under ACS-Community organization.
+You can create repositories in your own account, or in an organization that you are a member of. In this case we have created the ACS repository under ACS-Community organization.
 
 ### Clone
 To clone a repository:
@@ -58,12 +58,12 @@ To create a new tag:
 
     mac - ~ $  git tag -a v0.1 -m 'Initial version'
 
-Move to specific tag:
+Switch the local copy to a specific tag:
 
     mac - ~ $  git checkout tags/<tag_name>
 
 ### Tags & Releases in Github
-Github provide a easy way to create tags & releases: after commit & push the changes, you can create new tags & releases using the web interface: [Creating Releases](https://help.github.com/articles/creating-releases). 
+Github provides a easy way to create tags & releases: after commit & push the changes, you can create new tags & releases using the web interface: [Creating Releases](https://help.github.com/articles/creating-releases). 
 
 ### Submodules
 Git has something called submodule support. This allows you to specify one or more other git repositories within another (like svn:externals):
