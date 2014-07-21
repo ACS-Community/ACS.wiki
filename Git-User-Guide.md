@@ -1,4 +1,4 @@
-This is a reference guide on relevant git commands to use and maintain this repository. In addition you may want to visit the following public tutorials:
+This is a reference guide on relevant git commands to use and maintain this repository. For more extended reference you may want to visit the following public tutorials:
 - [Git-SCM documentation](http://git-scm.com)
 - [Code School](https://www.codeschool.com/courses/try-git)
 
