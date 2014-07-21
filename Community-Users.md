@@ -1,7 +1,7 @@
 Current ACS users include:
 
 | Project | ACS Version | Latest update | Contact person |
-| --------|---------|---------|
+| --------|---------|---------|---------|
 | CTA | 12.2/12.3 | Early 2014 | |
 | ASTRI | 12.3 | March 2014 | |
 | LLAMA | ? | ? | |
