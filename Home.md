@@ -7,3 +7,4 @@ Welcome to the official ACS Community wiki!
 
 Coming soon:
 - [Official Binaries](Official Binaries)
+- [ACS Workshops](ACS Workshops)
