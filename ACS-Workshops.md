@@ -1,4 +1,4 @@
-ACS Workshops have been organized by different community organizations. These are usually both community meetings and hands-on courses. Below is a list of the public instances of this event.
+ACS Workshops have been organized by different community organizations. These are usually both community meetings and hands-on courses. Below is a list of past public instances of this event.
 
 - [7th ACS Workshop 2010 (Antofagasta, Chile)](http://acsworkshop.disc.ucn.cl/home)
 - [6th ACS Workshop and Advanced Course 2009 (Valparaiso, Chile)](http://acsworkshop.inf.utfsm.cl/2009/)
