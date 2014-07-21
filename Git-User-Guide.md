@@ -1,3 +1,6 @@
+This is a reference guide on relevant git commands to use and maintain this repository. In addition you may want to visit the following public tutorials:
+- [Git-SCM documentation](http://git-scm.com)
+- [Code School](https://www.codeschool.com/courses/try-git)
 
 ### Setup your github account:
 Sign up in github -> Edit your profile -> SSH Keys -> Add SSH Key (Upload your public SSH key).
