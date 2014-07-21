@@ -1,4 +1,4 @@
-# Instructions
+
 ### Setup your github account:
 Sign up in github -> Edit your profile -> SSH Keys -> Add SSH Key (Upload your public SSH key).
 
