@@ -1,4 +1,8 @@
-Welcome to the ACS Community wiki!
+Welcome to the official ACS Community wiki!
+
+- [Official Binaries](Official Binaries)
+
+- [Community Users](Community Users)
 
 - [ALMA Resources](ALMA Resources)
 
