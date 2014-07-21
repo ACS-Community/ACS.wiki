@@ -8,6 +8,10 @@ This is a summary of repository contents.
 - **LGPL:** Core ACS packages released under LGPL license
 - **RPM:** packaging tools and scripts to generate an ACS distribution based on RPM
 
+Additionally these two files are relevant to identify an ACS release:
+- **ACS_VERSION:** The current ACS version
+- **ACS_PATH_LEVEL:** The current ACS patch level
+
 ### Building ACS
 ...
 
