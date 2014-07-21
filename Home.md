@@ -1,5 +1,5 @@
 Welcome to the ACS Community wiki!
 
-- [Shared Resources](Shared Resources)
+- [ALMA Resources](ALMA Resources)
 
 - [Git Overview](Instructions)
