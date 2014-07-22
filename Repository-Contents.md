@@ -12,6 +12,9 @@ Additionally these two files are relevant to identify an ACS release:
 - **ACS_VERSION:** The current ACS version
 - **ACS_PATH_LEVEL:** The current ACS patch level
 
+### Checking out ACS
+...
+
 ### Building ACS
 ...
 
