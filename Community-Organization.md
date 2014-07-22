@@ -1,8 +1,10 @@
 ### Introduction
-The ALMA Common Software (ACS) is a control framework that provides general purpose distributed system functionality. It was initially created in the early 2000s to be used by the Atacama Large Milimiter/Sub-milimiter Array (ALMA). It has also been released under the GNU Lesser General Public License (LGPL), allowing other projects to use it. This repository maintains the LGPL version for the broader ACS Community. The community wiki provides relevant documentation and references to shared resources, while this page defines the general organization of the community.
+The ALMA Common Software (ACS) is a control framework that provides general purpose distributed system functionality. It was initially created in the early 2000s to be used by the Atacama Large Milimiter/Sub-milimiter Array ([ALMA](http://www.almaobservatory.org/)), a radio astronomy observatory. It has also been released under the GNU Lesser General Public License (LGPL), allowing other projects to use it and people in multiple organization to collaborate in its development. This repository maintains the open-source version for the broader ACS Community. The [community wiki](Home) provides relevant documentation and references to shared resources, while this page defines the general organization of the community.
 
 ### Community definition
-...
+The "Community" is defined as the group of all ACS developers and users. A list of projects currently using 
+Community Users
+
 
 ### Community maintained Services
 ...
