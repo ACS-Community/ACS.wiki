@@ -9,7 +9,11 @@ The community maintains this [Community Repository](https://github.com/ACS-Commu
 Following the git philosophy each community member is welcome to clone the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
 ### Community maintained Services
-...
+- [GitHub](https://github.com/ACS-Community/ACS)
+- [Wiki](https://github.com/ACS-Community/ACS/wiki)
+- [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
+- *Build and test server (TBD)*
+- *Binary repository (TBD)*
 
 ### Issue reporting
 Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). As well, any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration to the Community Repository.
