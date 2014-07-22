@@ -2,29 +2,45 @@
 The ALMA Common Software (ACS) is a control framework that provides general purpose distributed system functionality. It was initially created in the early 2000s to be used by the Atacama Large Milimiter/Sub-milimiter Array ([ALMA](http://www.almaobservatory.org/)), a radio astronomy observatory. It has also been released under the GNU Lesser General Public License (LGPL), allowing other projects to use it and people in multiple organization to collaborate in its development. This repository maintains the open-source version for the broader ACS Community. The [community wiki](Home) provides relevant documentation and references to shared resources, while this page defines the general organization of the community.
 
 ### Community definition
-The "Community" is defined as the group of all ACS developers and users. A list of projects currently using 
-Community Users
+The "Community" is defined as the group of all ACS developers and users. A list of projects currently using ACS is maintained [here](Community Users).
 
+While ALMA maintains its own repository, the community maintains this [Community Repository](https://github.com/ACS-Community/ACS), containing all LGPL released modules of the ACS framework. Patches coming from both ALMA and the community are regularly integrated to the Community Repository, according to the procedures described below.
 
 ### Community maintained Services
 ...
 
+### Issue reporting
+Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues).
+
 ### Integration of patches
 Bug fixes and new features can be added by anyone in the community in their repository clone. The following procedure explains how to integrate patches back to the main repository.
 
-* Decision-Making Committee 
-  * Task definition per role
-  * Election of members
-* Patch submission rules
-  * Unit test
-  * Code formatting
-  * Peer review
+#### Submission requirements
+Every patch integration request must consist of a git-formatted patch file attached to the corresponding [issue ticket](https://github.com/ACS-Community/ACS/issues), which should contain at least:
+* Patch title
+* Motivation
+* Implementation description
+
+Once attached, the ticket should be assigned to the integration comity (see below).
+
+#### Review process
+Every patch submission integration request will be peer-reviewed and tested prior to its commit to the Community Repository. Every patch must comply with ACS coding standards and be testable through an existing or new Unit Test.
+
+*TBD: code formatting standard and minimal testing rules.*
 
 #### Nominated roles
-As of July 2014, Jorge Avarias (javarias [at] nrao.edu) is the person in charge of receiving new patches and approving them for integration into the Community Repository.
+A community designated comity is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
-### Synchronization with ALMA Repo
-...
+As of July 2014, Jorge Avarias (javarias [at] nrao.edu) is the head of the integration comity.
+
+*TBD: Election process.*
+
+### Synchronization with ALMA Repository
+ALMA has an incremental release process as per which a new ACS release is available every 2 to 3 months. New ACS releases are made available on a public ALMA repository. It is the responsibility of the Community Repository maintainers to pull any changes from the ALMA repository.
 
 #### Nominated roles
-As of July 2014, Joe Schwarz (joseph.schwarz [at] brera.inaf.it) is the person in charge of pulling new releases from the ALMA Repository into the Community Repository.
+A community designated person is in charge of pulling new releases from the ALMA Repository into the Community Repository, prior consultation with the integration comity.
+
+As of July 2014, Joe Schwarz (joseph.schwarz [at] brera.inaf.it) is the responsible of this role.
+
+*TBD: Election process.*
