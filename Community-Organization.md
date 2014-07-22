@@ -37,7 +37,7 @@ Every patch submission integration request will be peer-reviewed and tested prio
 #### Nominated roles
 A community designated comity is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
-As of July 2014, Jorge Avarias (javarias [at] nrao.edu) is the head of the integration comity.
+As of July 2014, **Jorge Avarias (javarias [at] nrao.edu)** is the head of the integration comity.
 
 *TBD: Election process.*
 
@@ -47,6 +47,6 @@ ALMA has an incremental release process as per which a new ACS release is availa
 #### Nominated roles
 A community designated person is in charge of pulling new releases from the ALMA Repository into the Community Repository, prior consultation with the integration comity.
 
-As of July 2014, Joe Schwarz (joseph.schwarz [at] brera.inaf.it) is the responsible of this role.
+As of July 2014, **Joe Schwarz (joseph.schwarz [at] brera.inaf.it)** is the responsible of this role.
 
 *TBD: Election process.*
