@@ -6,7 +6,7 @@ The "Community" is defined as the group of all ACS developers and users. A list 
 
 The community maintains this [Community Repository](https://github.com/ACS-Community/ACS), containing all LGPL released modules of the ACS framework. Patches coming from both ALMA and the broader community are regularly integrated to the Community Repository, according to the procedures described below.
 
-Following the git philosophy each community member is welcome to clone the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
+Following the git philosophy each community member is welcome to fork the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
 ### Community maintained Services
 - [GitHub](https://github.com/ACS-Community/ACS)
@@ -19,7 +19,7 @@ Following the git philosophy each community member is welcome to clone the repos
 Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). As well, any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration to the Community Repository.
 
 ### Integration of patches
-Bug fixes and new features can be added by anyone in the community in their repository clone. The following procedure explains how to integrate patches back to the main repository.
+Bug fixes and new features can be added by anyone in the community in their repository fork. The following procedure explains how to integrate patches back to the main repository.
 
 #### Submission requirements
 Every patch integration request must consist of a git-formatted patch file attached to the corresponding [issue ticket](https://github.com/ACS-Community/ACS/issues), which should contain at least:
