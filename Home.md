@@ -1,6 +1,8 @@
-Welcome to the official ACS Community wiki!
+### Welcome to the official ACS Community wiki!
 
-- [Community Organization](Community Organization)
+**Start here: [Community Organization](Community Organization)**
+
+Other topics:
 - [Community Users](Community Users)
 - [Repository Contents](Repository Contents)
 - [ALMA Resources](ALMA Resources)
