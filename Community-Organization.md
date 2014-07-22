@@ -1,10 +1,15 @@
-## Community Organization - Guidelines
-
 ### Introduction
+The ALMA Common Software (ACS) is a control framework that provides general purpose distributed system functionality. It was initially created in the early 2000s to be used by the Atacama Large Milimiter/Sub-milimiter Array (ALMA). It has also been released under the GNU Lesser General Public License (LGPL), allowing other projects to use it. This repository maintains the LGPL version for the broader ACS Community. The community wiki provides relevant documentation and references to shared resources, while this page defines the general organization of the community.
 
-### Repository Structure
+### Community definition
+...
 
-### Guidelines for approve/reject bug fixes and new features
+### Community maintained Services
+...
+
+### Integration of patches
+Bug fixes and new features can be added by anyone in the community in their repository clone. The following procedure explains how to integrate patches back to the main repository.
+
 * Decision-Making Committee 
   * Task definition per role
   * Election of members
@@ -13,8 +18,11 @@
   * Code formatting
   * Peer review
 
-### Synchronisation with ALMA Repo
+#### Nominated roles
+As of July 2014, Jorge Avarias (javarias [at] nrao.edu) is the person in charge of receiving new patches and approving them for integration into the Community Repository.
 
-### Build System (Jenkins)
-* Master
-* Otras versiones
+### Synchronization with ALMA Repo
+...
+
+#### Nominated roles
+As of July 2014, Joe Schwarz (joseph.schwarz [at] brera.inaf.it) is the person in charge of pulling new releases from the ALMA Repository into the Community Repository.
