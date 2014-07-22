@@ -13,7 +13,7 @@ Following the git philosophy each community member is welcome to clone the repos
 - [Wiki](https://github.com/ACS-Community/ACS/wiki)
 - [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
 - *Build and test server (TBD)*
-- *Binary repository (TBD)*
+- *[Binary repository](Official Binaries) (TBD)*
 
 ### Issue reporting
 Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). As well, any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration to the Community Repository.
