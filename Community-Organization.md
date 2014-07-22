@@ -10,7 +10,7 @@ While ALMA maintains its own repository, the community maintains this [Community
 ...
 
 ### Issue reporting
-Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues).
+Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). As well, any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration to the Community Repository.
 
 ### Integration of patches
 Bug fixes and new features can be added by anyone in the community in their repository clone. The following procedure explains how to integrate patches back to the main repository.
