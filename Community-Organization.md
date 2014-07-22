@@ -12,7 +12,7 @@ Following the git philosophy each community member is welcome to clone the repos
 - [GitHub](https://github.com/ACS-Community/ACS)
 - [Wiki](https://github.com/ACS-Community/ACS/wiki)
 - [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
-- *Build and test server (TBD)*
+- *[Build and test server](http://jenkins-ci.org/) (TBD)*
 - *[Binary repository](Official Binaries) (TBD)*
 
 ### Issue reporting
