@@ -17,9 +17,9 @@ Bug fixes and new features can be added by anyone in the community in their repo
 
 #### Submission requirements
 Every patch integration request must consist of a git-formatted patch file attached to the corresponding [issue ticket](https://github.com/ACS-Community/ACS/issues), which should contain at least:
-* Patch title
-* Motivation
-* Implementation description
+* Patch title (One-line summary)
+* Motivation (Why is this change needed?)
+* Implementation description (What was changed and what is its impact?)
 
 Once attached, the ticket should be assigned to the integration comity (see below).
 
