@@ -4,7 +4,9 @@ The ALMA Common Software (ACS) is a control framework that provides general purp
 ### Community definition
 The "Community" is defined as the group of all ACS developers and users. A list of projects currently using ACS is maintained [here](Community Users).
 
-While ALMA maintains its own repository, the community maintains this [Community Repository](https://github.com/ACS-Community/ACS), containing all LGPL released modules of the ACS framework. Patches coming from both ALMA and the community are regularly integrated to the Community Repository, according to the procedures described below.
+The community maintains this [Community Repository](https://github.com/ACS-Community/ACS), containing all LGPL released modules of the ACS framework. Patches coming from both ALMA and the broader community are regularly integrated to the Community Repository, according to the procedures described below.
+
+Following the git philosophy each community member is welcome to clone the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
 ### Community maintained Services
 ...
