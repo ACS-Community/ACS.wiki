@@ -12,14 +12,16 @@ Additionally these two files are relevant to identify an ACS release:
 - **ACS_VERSION:** The current ACS version
 - **ACS_PATH_LEVEL:** The current ACS patch level
 
-### Branches
-...
-
 ### Checking out ACS
 
     ~ $  git clone git@github.com:ACS-Community/ACS.git
 
 Further git references and conversion from/to other SCMs are available [here](Git User Guide).
+
+### Branches
+New development and patches are always applied to the master, while every ACS release is split off into a separate branch.
+
+*TBD: Community releases?*
 
 ### Building ACS
 ...
