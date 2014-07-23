@@ -91,3 +91,6 @@ To pull the latest version of each submodules:
 
     mac - ~ $  git submodule foreach git pull origin master
     mac - ~ $  git commit -am "Pulled down update to ..."
+
+### Git and SVN
+...
