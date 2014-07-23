@@ -24,7 +24,7 @@ New development and patches are always applied to the master, while every ACS re
 *TBD: Community releases?*
 
 ### Building ACS
-...
+*TBD*
 
 ### Code Examples
 Implementation language specific code examples are available as follows:
