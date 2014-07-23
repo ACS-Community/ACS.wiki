@@ -17,7 +17,7 @@ Additionally these two files are relevant to identify an ACS release:
 
 ### Checking out ACS
 
-    mac - ~ $  git clone git@github.com:ACS-Community/ACS.git
+    ~ $  git clone git@github.com:ACS-Community/ACS.git
 
 Further git references and conversion from/to other SCMs are available [here](Git User Guide).
 
