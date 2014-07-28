@@ -12,12 +12,7 @@ Following the git philosophy each community member is welcome to fork the reposi
 
 Initially the Community will be led by an ACB composed by the following persons:
 
-- Jorge A.
-- Jorge I.
-- Joe S.
-- Matias M.
-- Jonathan A.
-- ...
+*TBD: Initial ACB composition.*
 
 The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active from July 2014 until June 2016, time at which an election process to replace them should be in place.
 
