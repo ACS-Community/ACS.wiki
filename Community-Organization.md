@@ -35,9 +35,9 @@ Every patch submission integration request will be peer-reviewed and tested prio
 *TBD: code formatting standard and minimal testing rules.*
 
 #### Nominated roles
-A community designated comity is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
+A community designated committee is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
-As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of the integration comity.
+As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of the integration committee.
 
 *TBD: Election process.*
 
