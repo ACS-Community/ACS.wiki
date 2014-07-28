@@ -1,6 +1,6 @@
 Current ACS users include:
 
-| Project | ACS Version | Latest update | Contact person |
+| Project | ACS Version | Latest update | Contact person(s) |
 | --------|---------|---------|---------|
 | ALMA | 2014.2 | June 2014 | ict-management@alma.cl  |
 | APEX | ? | ? | |
