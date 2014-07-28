@@ -1,5 +1,3 @@
-### Welcome to the official ACS Community wiki!
-
 **Start here: [Community Organization](Community Organization)**
 
 Other topics:
