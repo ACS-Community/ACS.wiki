@@ -1,6 +1,6 @@
 ### Welcome to the official ACS Community wiki!
 
-**Start here: [ACS-Community-Organization](Community Organization)**
+**Start here: [Community Organization](ACS-Community-Organization)**
 
 Other topics:
 - [Community Users](Community Users)
