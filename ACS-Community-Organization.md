@@ -1,14 +1,14 @@
 ### Introduction
 The ALMA Common Software (ACS) is a control framework that provides general purpose distributed system functionality. It was developed starting in early 2000s for the Atacama Large Milimiter/Sub-milimiter Array ([ALMA](http://www.almaobservatory.org/)) radio astronomy observatory. It has also been released under the GNU Lesser General Public License ([LGPL](http://opensource.org/licenses/lgpl-2.1.php)), allowing other projects to use it and people from other multiple institutions to collaborate in and contribute to its development. This repository maintains the open-source version for the broader ACS Community. The [community wiki](Home) provides relevant documentation and references to shared resources, while this page defines the general organization of the community.
 
-### Community definition
-The "Community" is defined as the group of all ACS developers and users. A list of projects currently using ACS is maintained [here](Community Users).
+### ACS Community definition
+The "ACS Community" (or "Community" from here onwards) is defined as the group of all ACS developers and users. A list of projects currently using ACS is maintained [here](Community Users).
 
 The community maintains this [Community Repository](https://github.com/ACS-Community/ACS), containing all LGPL released modules of the ACS framework. Patches coming from both ALMA and the broader community are regularly integrated to the Community Repository, according to the procedures described below.
 
 Following the git philosophy each community member is welcome to fork the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
-### ACS Community Board (ACB)
+### Community Board (ACB)
 
 Initially the Community will be led by an ACB composed by the following persons:
 
@@ -19,7 +19,7 @@ Initially the Community will be led by an ACB composed by the following persons:
 - Jonathan A.
 - ...
 
-The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active from July 2014 until June 2016.
+The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active from July 2014 until June 2016, time at which an election process to replace them should be developed.
 
 *TBD: Election process.*
 
