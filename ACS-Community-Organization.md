@@ -37,7 +37,7 @@ Every patch integration request must consist of a git-formatted patch file attac
 * Motivation (Why is this change needed?)
 * Implementation description (What was changed and what is its impact?)
 
-Once attached, the ticket should be assigned to the integration committee (see below).
+Once attached, the ticket should be assigned to the control committee (see below).
 
 #### Review process
 Every patch submission integration request will be peer-reviewed and tested prior to its commit to the Community Repository. Every patch must comply with ACS coding standards and be testable through an existing or new Unit Test.
@@ -47,7 +47,7 @@ Every patch submission integration request will be peer-reviewed and tested prio
 #### Community Control Board
 A community designated committee (CCB) is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
-As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of the integration committee.
+As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of the CCB.
 
 *TBD: CCB composition and election mechanism*
 
