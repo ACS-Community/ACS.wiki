@@ -8,6 +8,21 @@ The community maintains this [Community Repository](https://github.com/ACS-Commu
 
 Following the git philosophy each community member is welcome to fork the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
+### ACS Community Board (ACB)
+
+Initially the Community will be led by an ACB composed by the following persons:
+
+- Jorge A.
+- Jorge I.
+- Joe S.
+- Matias M.
+- Jonathan A.
+- ...
+
+The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active from July 2014 until June 2016.
+
+*TBD: Election process.*
+
 ### Community maintained Services
 - [GitHub](https://github.com/ACS-Community/ACS)
 - [Wiki](https://github.com/ACS-Community/ACS/wiki)
