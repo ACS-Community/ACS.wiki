@@ -97,7 +97,7 @@ Git and SVN repository can interact using `git svn`. This utility contains sever
 
 The tutorial to setup a git repository from another SVN repository is [here](http://git-scm.com/book/en/Git-and-Other-Systems-Git-and-Subversion) 
 
-In summary the following is the workflow used a git svn repository:
+In summary, the following is the workflow used in a git svn repository:
 
 1. Clone the svn repository using `git svn clone <svn_respository_address>`
 1. Work locally on the changes you want to do
