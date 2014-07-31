@@ -101,5 +101,5 @@ In summary, the following is the workflow used in a git svn repository:
 
 1. Clone the svn repository using `git svn clone <svn_respository_address>`
 1. Work locally on the changes you want to do
-1. Synchronize back changes done in remote svn repository using `git svn rebase`. There may be conflicts, resolve them according to git instructions
+1. Synchronize back changes from the remote svn repository using `git svn rebase`. There may be conflicts, resolve them according to git guidelines
 1. Push the changes done locally to the remote svn repository using `git svn dcommit`. This command change your commit data, adding extra info to the commit message changing the SHA1 checksum of the commit. 
