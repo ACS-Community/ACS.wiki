@@ -93,4 +93,15 @@ To pull the latest version of each submodules:
     mac - ~ $  git commit -am "Pulled down update to ..."
 
 ### Git and SVN
-...
+Git and SVN repository can interact using `git svn`. This utility contains several commands allowing bidirectional operation between Subversion and Git.
+
+The tutorial to setup a git repository from another SVN repository is [here](http://git-scm.com/book/en/Git-and-Other-Systems-Git-and-Subversion) 
+
+In summary the following is the workflow used a git svn repository
+1. Clone the svn repository using `git svn`
+
+    mac - ~ $  git svn clone <svn_respository_address>
+
+1. Work locally on the changes you want to do
+1. Synchronize back changes done in remote svn repository using `git svn rebase`. There may be conflicts, resolve them according to git instructions
+1. Push the changes done locally to the remote svn repository using `git svn dcommit`.
