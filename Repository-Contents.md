@@ -24,7 +24,21 @@ New development and patches are always applied to the master, while every ACS re
 *TBD: Community releases?*
 
 ### Building ACS
-*TBD*
+
+ACS can be built in Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit (also works on CentOS and Scientific Linux). In RHEL 6.X mico ORB, which is part of the external products, will fail, this is expected and should not affect the rest of the installation.
+
+To build ACS, it is required the instllation of the development tools coming with RHEL, plus the following packages:
+* ksh
+* blas-devel
+* expat-devel
+
+1. Create the **alma** directory `mkdir /alma/` and change the ownership to the user who will build ACS `chown -R <user> /alma`
+1. Source the ACS bash profile `source ACS/LGPL/acsBuild/config/.acs/.bash_profile.acs`
+1. Download the external products `cd ACS/ExtProd/PRODUCTS; ./download-products.sh`
+1. Build the external products `cd ACS/ExtProd/INSTALL; ./buildTools`
+1. Export the following environment variables: `export MAKE_NOSTATIC=yes; export MAKE_NOIFR_CHECK=on`
+1. Build ACS `cd ACS; make`
+1. ACS will be installed in `/alma/ACS-<version>/ACSSW`
 
 ### Code Examples
 Implementation language specific code examples are available as follows:
