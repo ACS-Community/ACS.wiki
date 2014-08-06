@@ -31,6 +31,7 @@ To build ACS, it is required the installation of the development tools package s
 * ksh
 * blas-devel
 * expat-devel
+* jdk-1.7.0 rpm downloaded from oracle
 
 The following are the steps to build ACS:
 
