@@ -33,6 +33,9 @@ To build ACS, it is required the installation of the development tools package s
 * expat-devel
 * jdk-1.7.0 rpm downloaded from oracle
 
+The following packaged are needed once ACS has been installed:
+* procmail
+
 The following are the steps to build ACS:
 
 1. Create the **alma** directory `mkdir /alma/` and change the ownership to the user who will build ACS `chown -R <user> /alma`
