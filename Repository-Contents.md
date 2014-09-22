@@ -39,7 +39,7 @@ The following packages are needed once ACS has been installed:
 The following are the steps to build ACS:
 
 1. Create the **alma** directory `mkdir /alma/` and change the ownership to the user who will build ACS `chown -R <user> /alma`
-1. Source the ACS bash profile `source ACS/LGPL/acsBuild/config/.acs/.bash_profile.acs`
+1. Source the ACS bash profile `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs`
 1. Download the external products `cd ACS/ExtProd/PRODUCTS; ./download-products.sh`
 1. Build the external products `cd ACS/ExtProd/INSTALL; ./buildTools`
 1. Export the following environment variables: `export MAKE_NOSTATIC=yes; export MAKE_NOIFR_CHECK=on`
