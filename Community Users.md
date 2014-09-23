@@ -11,5 +11,5 @@ Current ACS users include:
 | LLAMA | ? | ? | |
 | GTC | ? | ? | |
 | U. Bochum | 8.1 | ? | |
-| Sardinia Radio Telescope | ? | ? | |
+| Sardinia Radio Telescope | 8.2 | June 2011 | mbuttu@oa-cagliari.inaf.it |
 | SPARTA | ? | ? | |
