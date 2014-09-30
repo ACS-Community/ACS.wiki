@@ -4,7 +4,7 @@ Current ACS users include:
 | --------|---------|---------|---------|
 | ALMA | 2014.2 | June 2014 | ict-management@alma.cl  |
 | APEX | 12.3 | June 2014 | dmuders@mpifr-bonn.mpg.de  |
-| ARIES21 | ? | ? | |
+| ARIES21 |10.2 | February 2014 | pablo.devicente@oan.es |
 | ASTRI | 12.3 | March 2014 | |
 | Batman TNG | 11.x | October 2013 | |
 | CTA | 12.2/12.3 | Early 2014 | |
