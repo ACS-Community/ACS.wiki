@@ -45,6 +45,26 @@ The following are the steps to build ACS:
 1. Export the following environment variables: `export MAKE_NOSTATIC=yes; export MAKE_NOIFR_CHECK=on`
 1. Build ACS `cd ACS; make`
 
+It is possible to use multiple CPUs when ACS is being built. To do that the `MAKE_PARS` environment variable has to be exported and it should contain the make parameters to be used in the build.
+For example if your machine has 4 cores available, you can use:
+`MAKE_PARS=" -j 4 " make` in the top level ACS directory
+
+#### Running for first time ACS
+After ACS is installed it is require to check that the `/etc/hosts` file has been properly configured, otherwise ACS may not be able to start. The first entry on the `/etc/hosts` file will be used as the network interface used for ACS network communications, this interface can be the local loopback. The important thing here is that the short and the fully qualified network name have to be mapped to a network address.
+
+For example, if the machine used to run acs is called `acsvm`, its domain is localdomain, and its network adapter has the address `10.0.0.100`. If it is desired to use the local network adapter, then the `/etc/hosts` has to look like:
+```
+10.0.0.100  acsvm acsvm.localdomain
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4 
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+
+In the case the local loopback wants to be used (no communications outside the local machine), then the `/etc/hosts` file should look like
+```
+127.0.0.1   acsvm acsvm.localdomain localhost localhost.localdomain localhost4 localhost4.localdomain4 
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+
 ### Code Examples
 Implementation language specific code examples are available as follows:
 - [C++](https://github.com/ACS-Community/ACS/tree/master/LGPL/CommonSoftware/acsexmpl)
