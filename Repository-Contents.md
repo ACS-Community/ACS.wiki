@@ -56,13 +56,11 @@ For example, if the machine used to run acs is called `acsvm`, its domain is loc
 ```
 10.0.0.100  acsvm acsvm.localdomain
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4 
-::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
 ```
 
 In the case the local loopback wants to be used (no communications outside the local machine), then the `/etc/hosts` file should look like
 ```
 127.0.0.1   acsvm acsvm.localdomain localhost localhost.localdomain localhost4 localhost4.localdomain4 
-::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
 ```
 
 ### Code Examples
