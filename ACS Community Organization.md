@@ -22,6 +22,7 @@ The role of the ACB is to develop the initial ACS Community policies and procedu
 - [GitHub](https://github.com/ACS-Community/ACS)
 - [Wiki](https://github.com/ACS-Community/ACS/wiki)
 - [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
+- [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
 - [Build and test server](http://lc-ip92.inf.utfsm.cl/)
 - *[Binary repository](Official Binaries) (TBD)*
 
