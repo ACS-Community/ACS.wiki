@@ -8,6 +8,8 @@ The community maintains this [Community Repository](https://github.com/ACS-Commu
 
 Following the git philosophy each community member is welcome to fork the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
+The main communication platform is github, i.e. wiki for documentation and procedures and bug tracker for technical discussions, bug reports and feature requests. Additionally, important announcements are made through the acs-community-announce mailing list.
+
 ### ACS Community Board (ACB)
 
 Initially the Community will be led by an ACB composed by the following persons:
@@ -27,7 +29,7 @@ The role of the ACB is to develop the initial ACS Community policies and procedu
 - *[Binary repository](Official Binaries) (TBD)*
 
 ### Issue reporting
-Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). As well, any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration into the Community Repository.
+Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). Any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration into the Community Repository.
 
 ### Integration of patches
 Bug fixes and new features can be added by anyone in the community in their repository fork. The following procedure explains how to integrate patches back to the main repository.
