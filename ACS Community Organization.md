@@ -8,7 +8,7 @@ The community maintains this [Community Repository](https://github.com/ACS-Commu
 
 Following the git philosophy each community member is welcome to fork the repository and make changes as desired for their individual applications, while considering sending general purpose patches back to the Community Repository. This repository contains a working version with tested and peer-reviewed changes that should serve as the reference for the whole community.
 
-The main communication platform is github, i.e. wiki for documentation and procedures and bug tracker for technical discussions, bug reports and feature requests. Additionally, important announcements are made through the acs-community-announce mailing list.
+The main communication platform is github, i.e. wiki for documentation and procedures and issue tracker for technical discussions, bug reports and feature requests. Additionally, important announcements are made through the acs-community-announce mailing list.
 
 ### ACS Community Board (ACB)
 
