@@ -14,4 +14,4 @@ Current ACS users include:
 | Sardinia Radio Telescope | 8.2 | June 2011 | mbuttu@oa-cagliari.inaf.it |
 | SPARTA | ? | ? | |
 
-<https://www.google.com/maps/d/edit?mid=z_f5CoyQEjDo.k9VuqX5eHx7s>
+<https://www.google.com/maps/d/viewer?mid=z_f5CoyQEjDo.k9VuqX5eHx7s>
