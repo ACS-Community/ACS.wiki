@@ -9,5 +9,4 @@ Other topics:
 - [Git User Guide](Git User Guide)
 
 Coming soon:
-- [ACS Workshops](ACS Workshops)
 - [Official Binaries](Official Binaries)
