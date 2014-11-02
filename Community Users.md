@@ -13,3 +13,5 @@ Current ACS users include:
 | U. Bochum | 8.1 | ? | |
 | Sardinia Radio Telescope | 8.2 | June 2011 | mbuttu@oa-cagliari.inaf.it |
 | SPARTA | ? | ? | |
+
+<iframe src="https://www.google.com/maps/d/embed?mid=z_f5CoyQEjDo.k9VuqX5eHx7s" width="640" height="480"></iframe>
