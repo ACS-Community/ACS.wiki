@@ -49,7 +49,7 @@ It is possible to use multiple CPUs when ACS is being built. To do that the `MAK
 For example if your machine has 4 cores available, you can use:
 `MAKE_PARS=" -j 4 " make` in the top level ACS directory
 
-#### Running for first time ACS
+#### Running ACS for the first time
 After ACS is installed it is require to check that the `/etc/hosts` file has been properly configured, otherwise ACS may not be able to start. The first entry on the `/etc/hosts` file will be used as the network interface used for ACS network communications, this interface can be the local loopback. The important thing here is that the short and the fully qualified network name have to be mapped to a network address.
 
 For example, if the machine used to run acs is called `acsvm`, its domain is localdomain, and its network adapter has the address `10.0.0.100`. If it is desired to use the local network adapter, then the `/etc/hosts` has to look like:
