@@ -20,10 +20,11 @@ The role of the ACB is to develop the initial ACS Community policies and procedu
 
 *TBD: Election process.*
 
-### Community maintained Services
+### Community maintained services and resources
 - [GitHub](https://github.com/ACS-Community/ACS)
 - [Wiki](https://github.com/ACS-Community/ACS/wiki)
 - [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
+- [ACS Course material](https://github.com/ACS-Community/ACS-Workshop/wiki)
 - [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
 - [Build and test server](http://lc-ip92.inf.utfsm.cl/)
 - *[Binary repository](Official Binaries) (TBD)*
