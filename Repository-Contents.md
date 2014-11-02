@@ -21,8 +21,6 @@ Further git references and conversion from/to other SCMs are available [here](Gi
 ### Branches
 New development and patches are always applied to the master, while every ACS release is split off into a separate branch.
 
-*TBD: Community releases?*
-
 ### Building ACS
 
 ACS can be built in Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit (also works on CentOS and Scientific Linux). In RHEL 6.X mico ORB, which is part of the external products, will fail, this is expected and should not affect the rest of the installation.
