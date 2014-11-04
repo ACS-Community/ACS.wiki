@@ -59,9 +59,6 @@ As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of
 ### Synchronization with ALMA Repository
 ALMA has an incremental release process by which a new ACS release is available every 2 to 3 months. New ACS releases are made available on a public ALMA repository. It is the responsibility of the Community Repository maintainers to pull any changes from the ALMA repository.
 
-#### Nominated roles
-A community designated person is in charge of pulling new releases from the ALMA Repository into the Community Repository, prior consultation with the integration committee.
+The CCB decides on changes to be pulled from the ALMA repository into the Community repository for every new ALMA release. A member of the CCB is in charge of executing this pull process.
 
 As of July 2014, **[Joe Schwarz](https://github.com/jhschwarz)** has assumed this role.
-
-*TBD: Election process.*
