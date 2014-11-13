@@ -16,7 +16,7 @@ Initially the Community will be led by an ACB composed by the following persons:
 
 *TBD: Initial ACB composition.*
 
-The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active from July 2014 until June 2016, time at which an election process to replace the Board members should be in place.
+The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active for 2 years, at which time an election process to replace the original Board members should be in place.
 
 *TBD: Election process.*
 
