@@ -10,7 +10,8 @@ Current ACS users include:
 | CTA | 12.2/12.3 | Early 2014 | |
 | LLAMA | ? | ? | |
 | GTC | ? | ? | |
-| U. Bochum | 8.1 | ? | |
+| Ruhr-Uni. Bochum | 8.1 | ? | |
+| UTFSM | Community trunk | - |  |
 | INAF Radiotelescopes | 8.2 | June 2011 | orlati@ira.inaf.it |
 | SPARTA | ? | ? | |
 
