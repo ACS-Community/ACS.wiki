@@ -39,14 +39,15 @@ Every patch submission integration request will be peer-reviewed and tested prio
 
 *TBD: code formatting standard and minimal testing rules.*
 
-#### Community Control Board (CCB)
+
+### Community Control Board (CCB)
 A CCB is designated by the community and is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
 As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of the CCB.
 
 *TBD: CCB composition and election mechanism*
 
-### Synchronization with ALMA Repository
+#### Synchronization with ALMA Repository
 ALMA has an incremental release process by which a new ACS release is available every 2 to 3 months. New ACS releases are made available on a public ALMA repository. It is the responsibility of the Community Repository maintainers to pull any changes from the ALMA repository.
 
 The CCB decides on changes to be pulled from the ALMA repository into the Community repository for every new ALMA release. A member of the CCB is in charge of executing this pull process.
