@@ -17,5 +17,5 @@
 - [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
 - [Build and test server](http://lc-ip92.inf.utfsm.cl/)
 
-#### Coming soon:
+#### Coming soon
 - [Official Binaries](Official Binaries)
