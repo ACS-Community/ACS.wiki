@@ -2,11 +2,20 @@
 
 **Start here: [Community Organization](ACS-Community-Organization)**
 
-Other topics:
+#### Other topics
 - [Repository Contents](Repository Contents)
 - [Community Users](Community Users)
 - [ALMA Resources](ALMA Resources)
 - [Git User Guide](Git User Guide)
 
-Coming soon:
+#### Community maintained services and resources
+- [Official source code](https://github.com/ACS-Community/ACS)
+- [Wiki](https://github.com/ACS-Community/ACS/wiki)
+- [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
+- [Document repository](https://github.com/ACS-Community/documents)
+- [ACS Course material](https://github.com/ACS-Community/ACS-Workshop/wiki)
+- [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
+- [Build and test server](http://lc-ip92.inf.utfsm.cl/)
+
+#### Coming soon:
 - [Official Binaries](Official Binaries)
