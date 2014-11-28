@@ -14,11 +14,11 @@ The main communication platform is github, i.e. wiki for documentation and proce
 
 Initially the Community will be led by an ACB composed by the following persons:
 
-*TBD: Initial ACB composition.*
-
 The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active for 2 years, at which time an election process to replace or confirm the original Board members should be in place.
 
-*TBD: Election process.*
+Among the initial tasks of the CCB:
+* Define ACB and CCB election process.
+* Review and add to the Road Map proposal.
 
 ### Issue reporting
 Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). Any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration into the Community Repository.
@@ -37,19 +37,15 @@ Once attached, the ticket should be assigned to the control committee (see below
 #### Review process
 Every patch submission integration request will be peer-reviewed and tested prior to its commit to the Community Repository. Every patch must comply with ACS coding standards and be testable through an existing or new Unit Test.
 
-*TBD: code formatting standard and minimal testing rules.*
-
 
 ### Community Control Board (CCB)
 A CCB is designated by the community and is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
-As of July 2014, **[Jorge Avarias](https://github.com/javarias)** is the head of the CCB.
-
-*TBD: CCB composition and election mechanism*
+Among the initial tasks of the CCB:
+* Define code formatting standard and minimal testing rules.
+* Define pull request procedure.
 
 #### Synchronization with ALMA Repository
 ALMA has an incremental release process by which a new ACS release is available every 2 to 3 months. New ACS releases are made available on a public ALMA repository. It is the responsibility of the Community Repository maintainers to pull any changes from the ALMA repository.
 
 The CCB decides on changes to be pulled from the ALMA repository into the Community repository for every new ALMA release. A member of the CCB is in charge of executing this pull process.
-
-As of July 2014, **[Joe Schwarz](https://github.com/jhschwarz)** has assumed this role.
