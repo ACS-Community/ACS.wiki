@@ -43,9 +43,8 @@ A CCB is designated by the community and is in charge of receiving new patches, 
 
 Among the initial tasks of the CCB:
 * Define code formatting standard and minimal testing rules.
+* Define Community release structure.
 * Define pull request procedure.
 
 #### Synchronization with ALMA Repository
-ALMA has an incremental release process by which a new ACS release is available every 2 to 3 months. New ACS releases are made available on a public ALMA repository. It is the responsibility of the Community Repository maintainers to pull any changes from the ALMA repository.
-
-The CCB decides on changes to be pulled from the ALMA repository into the Community repository for every new ALMA release. A member of the CCB is in charge of executing this pull process.
+ALMA has an incremental release process by which a new ACS release is available every 2 to 3 months. Once a new ACS releases is made available by ESO on their public repository it is the responsibility of the CCB to pull changes according to the community standards.
