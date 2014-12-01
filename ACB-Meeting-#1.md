@@ -1,0 +1,19 @@
+* **Date:** TBD
+* **Location:** Skype
+* **Attendees:** 
+
+## Pre-meeting Homework
+* Review ACS community organization outline (https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization)
+* Review ACS Community roadmap (https://github.com/ACS-Community/documents/blob/master/roadmap.pdf).
+* Review minutes of the ACS workshop advanced track (https://ictwiki.alma.cl/twiki/bin/view/Main/AdvancedTrackMinutes).
+
+## Agenda
+* ACS Community status.
+* Elect board Chair and define other relevant roles.
+* Approve current community organization outline, or propose improvements.
+* Define community's infrastructure priorities (build system, documentation, etc).
+* Define community's development priorities (code).
+* Define efficient communication channels.
+* Summary:
+ * Action items.
+ * Tentative date for next meeting.
