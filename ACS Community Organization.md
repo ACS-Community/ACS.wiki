@@ -17,8 +17,9 @@ Initially the Community will be led by an ACB composed by the following persons:
 The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active for 2 years, at which time an election process to replace or confirm the original Board members should be in place.
 
 Among the initial tasks of the CCB:
+* Review and update the community roadmap draft.
+* Define community infrastructure and development priorities.
 * Define ACB and CCB election process.
-* Review and add to the Road Map proposal.
 
 ### Issue reporting
 Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). Any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration into the Community Repository.
