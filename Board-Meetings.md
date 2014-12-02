@@ -1,5 +1,5 @@
 ## ACS Community Board
-* [ACB Meeting #1](ACB-Meeting-%231)
+* [ACB Meeting #1](ACB-Meeting-%231) - Date TBD
 
 ## Community Control Board
-* TBD
+* CCB Meeting #1 - Date TBD
