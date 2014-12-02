@@ -7,6 +7,7 @@
 - [Community Users](Community Users)
 - [ALMA Resources](ALMA Resources)
 - [Git User Guide](Git User Guide)
+- [Community Board Meetings](Board Meetings)
 
 #### Community maintained services and resources
 - [Official source code](https://github.com/ACS-Community/ACS)
