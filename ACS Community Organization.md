@@ -21,6 +21,8 @@ Among the initial tasks of the CCB:
 * Define community infrastructure and development priorities.
 * Define ACB and CCB election process.
 
+ACB members are assigned the corresponding administrator role in github.
+
 ### Issue reporting
 Community members may report bugs or request features through the [issue tracker](https://github.com/ACS-Community/ACS/issues). Any community member may pick up a ticket and initiate its discussion and implementation. All changes should be considered for integration into the Community Repository.
 
@@ -46,6 +48,8 @@ Among the initial tasks of the CCB:
 * Define code formatting standard and minimal testing rules.
 * Define Community release structure.
 * Define pull request procedure.
+
+CCB members are assigned the corresponding administrator role in github.
 
 #### Synchronization with ALMA Repository
 ALMA has an incremental release process by which a new ACS release is available every 2 to 3 months. Once a new ACS releases is made available by ESO on their public repository it is the responsibility of the CCB to pull changes according to the community standards.
