@@ -28,6 +28,46 @@ To build ACS, it is required the installation of the development tools package s
 * blas-devel
 * expat-devel
 * jdk-1.7.0 rpm downloaded from oracle
+* gcc
+* gcc-g++
+* make
+* byacc
+* gcc-fortran
+* patch
+* vim
+* vs
+* subversion
+* openssh
+* git
+* libX11-devel
+* libncurses-devel
+* libncursesw-devel
+* readline
+* libgdbm-devel
+* libbz2-devel
+* zlib-devel
+* libsqllite3-devel
+* openssl-devel
+* gdbm
+* libdb4.5-devel
+* openldap-devel
+* libfreetype-devel
+* libpng12-devel
+* libxml2-devel
+* libxslt-devel
+* sunrpc
+* gsl-devel
+* flex
+* xemacs
+* xemacs-sumo
+* doxygen
+* autoconf2.1
+* autoconf
+* mintty
+* bc
+* util-linux
+* unzip
+* time
 
 The following packages are needed once ACS has been installed:
 * procmail
