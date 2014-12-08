@@ -69,7 +69,7 @@ To build ACS, it is required the installation of the development tools package s
 * unzip
 * time
 
-The following packages are needed once ACS has been installed:
+Please consider that the names may vary depending on the OS used. The following packages are needed once ACS has been installed:
 * procmail
 
 The following are the steps to build ACS:
