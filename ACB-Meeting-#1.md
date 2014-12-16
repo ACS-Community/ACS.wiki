@@ -1,6 +1,6 @@
 * **Date:** Tu Dec 16th 2014, 14:30 UTC
 * **Location:** Skype
-* **Attendees:** Alessandro Caproni, Jorge Ibsen, Matthias Fuessling, Matias Mora, Guillermo Gimenez, Jorge Avarias (representing CCB)
+* **Attendees:** Alessandro Caproni, Jorge Ibsen, Matthias Fuessling, Matias Mora, Guillermo Gimenez, _Jorge Avarias (representing CCB)_
 
 ## Pre-meeting Homework
 * Review [ACS community organization outline](https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization)
