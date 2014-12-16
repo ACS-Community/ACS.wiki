@@ -56,6 +56,6 @@ ACB Meeting #1
  * **AI All**: contribute to this wiki once created
 * Note to CCB: define guidelines for new issue creation as part of patch integration standards
 * Next meeting:
- * Second half of January (to be coordinated by chair through a Doodle poll)
+ * Second half of January; to be coordinated by chair(s) through a Doodle poll
  * Report of open action items
  * Discuss development guidelines and collaboration opportunities
