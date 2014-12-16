@@ -1,4 +1,4 @@
-* **Date:** Dec 16th, 14:30 UTC
+* **Date:** Tu Dec 16th 2014, 14:30 UTC
 * **Location:** Skype
 * **Attendees:** Alessandro Caproni, Jorge Ibsen, Matthias Fuessling, Matias Mora, Guillermo Gimenez, Jorge Avarias (representing CCB)
 
