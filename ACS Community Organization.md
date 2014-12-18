@@ -11,8 +11,12 @@ Following the git philosophy each community member is welcome to fork the reposi
 The main communication platform is github, i.e. wiki for documentation and procedures and issue tracker for technical discussions, bug reports and feature requests. Additionally, important announcements are made through the acs-community-announce mailing list.
 
 ### ACS Community Board (ACB)
-
-Initially the Community will be led by an ACB composed by the following persons:
+**Current ACB members (November 2014 to November 2015):**
+* [Alessandro Caproni (ESO)](https://github.com/acaproni)
+* [Matthias Fuessling (DESY)](https://github.com/MatthiasFuessling) - **Deputy Board Chair**
+* [Guillermo Gimenez (LLAMA)](https://github.com/guigue)
+* [Jorge Ibsen (ALMA)](https://github.com/jorge-ibsen-ALMA)
+* [Matias Mora (NRAO)](https://github.com/moraklein) - **Board Chair**
 
 The role of the ACB is to develop the initial ACS Community policies and procedures and to ensure it grows as an all-inclusive fruitful and useful collaboration for its members. The ACB will be active for 2 years, at which time an election process to replace or confirm the original Board members should be in place.
 
@@ -42,6 +46,13 @@ Every patch submission integration request will be peer-reviewed and tested prio
 
 
 ### Community Control Board (CCB)
+**Current CCB members (November 2014 to November 2015):**
+* [Jorge Avarias (NRAO)](https://github.com/javarias)
+* [Rafael Hiriart (NRAO)](https://github.com/rhiriart)
+* [Joseph Schwarz (ASTRI)](https://github.com/jhschwarz)
+* [Tomas Staig (ALMA)](https://github.com/tstaig)
+* [Khushbu Verma (DESY)](https://github.com/khushbuv84)
+
 A CCB is designated by the community and is in charge of receiving new patches, reviewing and approving them for integration into the Community Repository.
 
 Among the initial tasks of the CCB:
