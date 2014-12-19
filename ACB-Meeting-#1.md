@@ -22,7 +22,7 @@
 ## Minutes
 ACB Meeting #1
 
-* **AI Matthias F.**: advanced track comments addition
+* **AI Matthias F.**: ACS Workshop advanced track comments addition
 * Matias M.: community status overview
 * Board member elected roles:
  * Board chair: Matias M. chair
@@ -30,7 +30,7 @@ ACB Meeting #1
 * ACS Community Organization: approved unanimously
  * **AI Matias M.**: add board members to wiki
  * **AI Matias M.**: restrict management pages access/edit?
- * **AI All**: add their e-mail addresses
+ * **AI All**: add e-mail address to github profile
 * Future: define board election protocol
  * AI Alessandro: write protocol and membership rules draft
  * Note to CCB: future CCB size might depend on amount of contributions
