@@ -32,7 +32,7 @@ ACB Meeting #1
  * **AI Matias M.**: restrict management pages access/edit?
  * **AI All**: add e-mail address to github profile
 * Future: define board election protocol
- * AI Alessandro: write protocol and membership rules draft
+ * **AI Alessandro**: write protocol and membership rules draft
  * Note to CCB: future CCB size might depend on amount of contributions
 * Community resources:
  * UTFSM build server / repository (maintained for now by Jorge A.)
