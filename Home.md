@@ -20,3 +20,4 @@
 
 #### Coming soon
 - [Official Binaries](Official Binaries)
+- [Project Proposals](Project-Proposals)
