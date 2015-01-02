@@ -1,8 +1,8 @@
-### Welcome to the official ACS Community wiki!
+### Welcome to the official ACS Community Wiki!
 
 **Start here: [Community Organization](ACS-Community-Organization)**
 
-#### Other topics
+#### Other Wiki topics
 - [Repository Contents](Repository Contents)
 - [Community Users](Community Users)
 - [ALMA Resources](ALMA Resources)
@@ -18,6 +18,6 @@
 - [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
 - [Build and test server](http://lc-ip92.inf.utfsm.cl/)
 
-#### Coming soon
+#### Coming soon...
 - [Official Binaries](Official Binaries)
 - [Project Proposals](Project-Proposals)
