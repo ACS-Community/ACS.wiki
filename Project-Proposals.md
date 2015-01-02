@@ -43,7 +43,7 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 
 #### Extend ACS compatibility for hardware interfacing
 * **Description:** Provide a community-supported code base for DevIO hardware drivers (e.g. CAN, OPC UA). Consolidate already existing contributions. Provide support for RTLinux microkernel as an alternative for the (proprietary) RTAI support.
-* **Motivation:** Everybody using a control framework needs to interface with hardware devices at some point. ACS provides the DevIO layer to implement hardware drivers, being a key piece of software to be shared among projects using the same type of protocols. In particular, extending the support for commonly used hardware protocols is a fundamental part of facilitating the usage of ACS.
+* **Motivation:** Everybody using a control framework needs to interface with hardware devices at some point. ACS provides the DevIO layer to implement hardware drivers accessible through BACI. The implementations already tested by projects using ACS are key piece of software to be shared among projects using the same type of protocols. In particular, extending the support for commonly used hardware protocols is a fundamental part of facilitating the usage of ACS.
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
 * **Issue Id:** [#20](https://github.com/ACS-Community/ACS/issues/20) _(partial)_
@@ -62,40 +62,25 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Priority:** _TBD_
 * **Issue Id:** _TBD_
 
-***
+#### Complete BACI implementation for all supported languages
+* **Description:** Align BACI supported types among all ACS-supported languages (C++, Java, Python). 
+* **Motivation:** Since ALMA only uses C++ BACI properties the implementations in Java and Python have been on-demand and are in a relatively incomplete state. While other projects have interest in using Java properties, aligning all three languages is desirable for consistency.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** [#24](https://github.com/ACS-Community/ACS/issues/24)
 
-_Preliminary summary of topics._
-* Reorganize ACS distribution [#1](https://github.com/ACS-Community/ACS/issues/1)
- * Use Python from Linux distribution [#16](https://github.com/ACS-Community/ACS/issues/16)
- * ACE+TAO RPM [#17](https://github.com/ACS-Community/ACS/issues/17)
- * Repackage ACS into modular pieces
- * Provide a new building system to enable automatic dependency resolution
-* Port ACS to RHEL/CentOS 7 [#5](https://github.com/ACS-Community/ACS/issues/5)
-* Port ACS to other platforms
- * Port to Ubuntu [#10](https://github.com/ACS-Community/ACS/issues/10)
- * Port to OSX [#23](https://github.com/ACS-Community/ACS/issues/23)
- * Port to Fedora [fork](https://github.com/tstaig/ACS/tree/FedoraPort)
- * Port to Ubuntu [fork](https://github.com/javarias/ACS/tree/ubuntu-port)
- * Port to Debian [fork](https://github.com/labarbas/ACS/tree/debian-port)
- * ACS native Windows porting [#22](https://github.com/ACS-Community/ACS/issues/22)
-* Port ACS to embedded platforms
- * Compile ACS for ARM platforms [#3](https://github.com/ACS-Community/ACS/issues/3)
- * Profile ACS container and clients to minimize memory/processor footprint
- * Provide support for RTLinux microkernel as an alternative for the (proprietary) RTAI support.
- * Provide DevIO (hardware driver) community-supported code base (some contributions already exist)
-* Profile/audit ACS services and explore alternatives
- * CORBA NC alternatives [#6](https://github.com/ACS-Community/ACS/issues/6)
- * Define metrics to measure services reliability
- * Define monitoring tools for services
- * Explore alternatives for each service (if necessary)
-* Provide ACS component code generation for all supported languages
- * Code generation based on UML class model
- * Code generation based on state machine models
- * Code generation based on XML spreadsheets for characteristic components
-* Complete BACI implementation for Java and Python [#24](https://github.com/ACS-Community/ACS/issues/24)
-* Add generic TMCDB support and tools (e.g. tmcdb-explorer)
-* Development tools
- * Eclipse plugin for ACS Java development [plugin](https://github.com/javarias/acsJava-EclipsePlugin)
- * Integrate ACS development to one or more suitable IDEs
- * Automated ACS testing environment (explore suitable TAT-replacement)
- * Support easy GUI development platform(s) (e.g. IDE plugins)
+#### Add generic TMCDB-like support and tools
+* **Description:** Create a generic and extensible configuration database that can be stored in SQL tables and modified through a comprehensive GUI. Use ALMA's "Telescope Monitor and Control Database" (TMCDB) and TMCDB Explorer GUI as main reference.
+* **Motivation:** ACS provides an XML configuration database (CDB), which is very well suited for relatively small deployments. However, larger systems may benefit from an SQL-based database and corresponding access tools. While ALMA's TMCDB has proven to be a practical solution, it has many ALMA-specific parts and partially shared with other observatory subsystems. Other projects have an interest in using a TMCDB-like solution and have advanced in adapting the relevant parts for their usage.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_
+
+#### Development tools
+* **Description:** Identify a suitable IDE for all ACS-supported languages. Create plugins to integrate the ACS development environment and generate component code skeletons (see "code generation" project). Provide support for an automated ACS testing environment (ACS component code execution), e.g. integrating an acscommandcenter-like GUI, generating xUnit code skeletons, etc. Support easy deployment into target embedded systems (see "embedded platforms" project).
+* **Motivation:** Integrated Development Environments (IDEs) ease the development of code in general and within complex frameworks in particular. They also have the potential to lower the learning curve of newcomers. While ACS ships Eclipse as its default IDE, it does not currently provide any integration. A working prototype of a [Java plugin for Eclipse](https://github.com/javarias/acsJava-EclipsePlugin) is currently available from a third-party repository.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_
+
+***
