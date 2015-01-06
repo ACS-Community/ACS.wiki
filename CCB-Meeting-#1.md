@@ -13,9 +13,9 @@
 * Elect head of CCB and other roles.
 * Define procedure to review, accept and merge contributions:
  * Specify coding styles for each supported language (C++, Java and Python)
- * Define guides for unit test set required.
+ * Define guides for required unit test set.
  * Define minimal design documentation in case of new features.
-* Define protocol to merge patches coming from ALMA.
+* Define protocol to merge patches from ALMA.
 * Formalize the way how to give progress updates to the community.
-* Define a release plan (version numbers, when we do a release?)
-* Does make sense to merge ACS contributed code into github? If the answer is yes, How we proceed?
+* Define a release plan (version numbers, when do we do a release?)
+* Does it make sense to merge ACS contributed code into github? If yes, how do we proceed?
