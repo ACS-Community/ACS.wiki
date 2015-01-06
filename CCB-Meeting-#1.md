@@ -3,6 +3,7 @@
 * **Attendees:** Jorge Avarias, Rafael Hiriart, Joseph Schwarz, Tomas Staig, Khushbu Verma, _Matias Mora (representing ACB)_
 
 ## Pre-meeting Homework
+* Review [ACS community organization outline](https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization)
 * Review [ACS Community roadmap](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf).
 * Review [ACS contributed code](https://ictwiki.alma.cl/twiki/bin/view/ZLegacy/ACS/ACSContributedCode)
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
