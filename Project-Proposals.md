@@ -51,13 +51,13 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 
 #### Profile/audit ACS services and explore alternatives
 * **Description:** Define metrics and monitoring tools to measure service reliabilities. If deficiencies are detected explore improvement possibilities or implementation alternatives.
-* **Motivation:** From operational experiences some ACS services have the potential to be improved or to exchange the underlying engine. Successful replacements such as the use of (proprietary) RTI DDS for the bulk data system instead of TAO A/V at ALMA show that it is possible to significantly improve system robustness and reliability in certain areas. A systematic profiling and audit of existing services under conditions similar to currently expected use cases is desirable to take informed decisions.
+* **Motivation:** From operational experiences some ACS services have the potential to be improved or to exchange the underlying engine. Successful replacements such as the use of (proprietary) RTI DDS for the bulk data system instead of TAO A/V at ALMA show that it is possible to significantly improve system robustness and reliability in certain areas. There has been some progress in identifying possible improvements of the C++ logging system (e.g. using Log4cpp instead of TAO Log), and the notification service (e.g. using DDS instead of TAO NS). A systematic profiling and audit of existing services under conditions similar to currently expected use cases is desirable to take informed decisions.
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
 * **Issue Id:** [#6](https://github.com/ACS-Community/ACS/issues/6) _(partial)_
 
 #### Provide ACS component code generation for all supported languages
-* **Description:** Extend existing code generation engines to all ACS-supported programming languages (Java, Python, C++); in particular code generation based on UML class and state machine models. Provide a code generation engine for characteristic components to expose hardware interfaces (translated into XML spreadsheets) through BACI properties.
+* **Description:** Extend existing code generation engines (from 3rd party repositories) to all ACS-supported programming languages (Java, Python, C++); in particular code generation based on UML class and state machine models. Provide a code generation engine for characteristic components to expose hardware interfaces (translated into XML spreadsheets) through BACI properties.
 * **Motivation:** Code generation can significantly accelerate the ACS component development process and lower the learning curve by hiding certain complexities and repetitive lines of code from the developer. It can also provide a skeleton implementation based on a UML model, similar to what modern modeling tools and IDEs provide. Successful usage of custom code generation at ALMA and AIRUB have shown this in practice.
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
@@ -73,6 +73,27 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 #### Add generic TMCDB-like support and tools
 * **Description:** Create a generic and extensible configuration database that can be stored in SQL tables and modified through a comprehensive GUI. Use ALMA's "Telescope Monitor and Control Database" (TMCDB) and TMCDB Explorer GUI as main reference.
 * **Motivation:** ACS provides an XML configuration database (CDB), which is very well suited for relatively small deployments. However, larger systems may benefit from an SQL-based database and corresponding access tools. While ALMA's TMCDB has proven to be a practical solution, it has many ALMA-specific parts and partially shared with other observatory subsystems. Other projects have an interest in using a TMCDB-like solution and have advanced in adapting the relevant parts for their usage.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_
+
+#### Component call interceptors
+* **Description:**  Provide "tight" container implementations in C++ and Python. Review and integrate the current C++ implementation (from 3rd party repository).
+* **Motivation:** Currently only the Java container has a "tight" implementation (i.e. allows to intercepts all function calls), using dynamic proxy interfaces. C++ and Python containers are only "porous" (i.e. forwards all functional calls directly to the component implementation objects). Some advantages of providing call interceptors for all supported languages are: (1) error traces could contain more complete messages (e.g. set the SourceObject filed); (2) the component initialization model could be changed freely (i.e. simplify init dependency issues); (3) provide more complete log information, which would allow to trace actions triggered from high-level components/GUIs through the system.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_ 
+
+#### Provide asynchronous calls for all supported languages
+* **Description:** Implement an asynchronous call engine that is component/container independent. The engine should be generic enough to support any kind of callbacks (derived from the Callback interface), not only ACS callbacks.
+* **Motivation:** Currently only limited support for asynchronous IDL method calls exists in C++ and Java. To provide consistency and ease of maintenance, a more complete and generic approach should be provided.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_
+
+#### Complete Python API to match other languages' capabilities
+* **Description:** Review the Python API and identify missing capabilities compared to other ACS-supported languages. Add missing capabilities.
+* **Motivation:** The Python API is not as complete as the C++ and Java APIs, mainly because of the rather limited use of Python components in existing projects. Capabilities like e.g. repeat guards are missing and should be provided to allow a more intensive usage of Python containers/components.
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
 * **Issue Id:** _TBD_
