@@ -3,4 +3,4 @@
 * [ACB Meeting #1](ACB-Meeting-%231) - Dec 16, 2014
 
 ### Community Control Board Meetings
-* CCB Meeting #1 - _Date TBD_
+* [CCB Meeting #1](CCB-Meeting-%231) - _Date TBD_
