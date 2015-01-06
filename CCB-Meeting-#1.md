@@ -8,7 +8,7 @@
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
 
 ## Agenda
-* CCB Role in the community.
+* Explanation of CCB Role in the community.
 * Elect head of CCB and other roles.
 * Define procedure to review, accept and merge contributions
  * Specify coding styles for each supported language (C++, Java and Python)
