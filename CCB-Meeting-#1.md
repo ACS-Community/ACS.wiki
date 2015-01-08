@@ -11,9 +11,7 @@
 ## Agenda
 * Explanation of CCB Role in the community.
 * Elect CCB roles.
- * Head
- * Deputy
- * Architect
+ * Chairman.
 * Write a draft to define procedure to review, accept and merge contributions, it should contain, at least the following definitions:
  * Specify coding styles for each supported language (C++, Java and Python)
  * Define guides for required unit test set.
