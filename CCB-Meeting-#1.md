@@ -6,7 +6,7 @@
 * Review [ACS community organization outline](https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization), specifically the CCB organization.
 * Review [ACS Community roadmap](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf).
 * Review [ACS contributed code ticket](https://github.com/ACS-Community/ACS/issues/20).
-* Review [CCB guidelines draft](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf?raw=true)
+* Review [CCB guidelines draft](https://github.com/ACS-Community/documents/blob/master/ccb.pdf?raw=true)
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
 
 ## Agenda
