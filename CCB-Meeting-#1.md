@@ -6,12 +6,14 @@
 * Review [ACS community organization outline](https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization), specifically the CCB organization.
 * Review [ACS Community roadmap](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf).
 * Review [ACS contributed code ticket](https://github.com/ACS-Community/ACS/issues/20).
+* Review [CCB guidelines draft](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf?raw=true)
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
 
 ## Agenda
 * Explanation of CCB Role in the community.
 * Elect CCB roles.
- * Chairman.
+ * Chairperson.
+* Approval of initial version of CCB guidelines.
 * Write a draft to define procedure to review, accept and merge contributions, it should contain, at least the following definitions:
  * Specify coding styles for each supported language (C++, Java and Python)
  * Define guides for required unit test set.
