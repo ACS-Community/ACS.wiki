@@ -37,7 +37,7 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 
 #### Port ACS to embedded platforms
 * **Description:** Compile ACS for ARM embedded platforms. Profile ACS container and clients to minimize memory/processor footprint.
-* **Motivation:** _Why is this project relevant?_
+* **Motivation:** For some specific hardware interfacing it is necessary to run at least parts of ACS in attached embedded systems. While modern embedded systems pose relatively less restrictions on memory and CPU resources, applications still need to optimize their use and be compiled for the specific target architecture. ARM in particular is one of the most widely used such platforms nowadays.
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
 * **Issue Id:** [#3](https://github.com/ACS-Community/ACS/issues/3) _(partial)_
