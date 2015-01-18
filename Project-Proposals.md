@@ -1,4 +1,4 @@
-This page lists project ideas for potential developments and collaborations within the ACS Community. Anyone is free to add ideas and/or pick up ideas for development. Please use the project template provided below.
+This page lists project ideas for potential developments and collaborations within the ACS Community. Anyone is free to add ideas and/or pick up ideas for development. Please use the project template provided [below](#template-project-title).
 
 The **ACS Community Board** is responsible for evaluating project ideas, assigning a relative priority (within the overall [Community roadmap](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf)), seeking support for development, and keeping this page organized.
 The **Community Control Board** is responsible for suggesting feasible project ideas, providing technical guidance for ongoing projects, and enforce adequate coding and testing standards for code that is being integrated to the official Community repository.
