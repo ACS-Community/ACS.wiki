@@ -56,13 +56,6 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Priority:** _TBD_
 * **Issue Id:** [#6](https://github.com/ACS-Community/ACS/issues/6) _(partial)_
 
-#### Provide monitoring tools and database support
-* **Description:** Implement efficient database support for the current BACI property monitor collector/blobber interfaces. Provide easy to use tools to access monitoring data, both for small and large deployment scenarios. 
-* **Motivation:** ACS provides a generic monitor collector mechanism to process any type of BACI values in regular intervals and make them available as "blobs" to a subscribed blobber component. A blobber can then store monitoring data through a generic DAO interface, which can be implemented using any desired persistence backend. In the case of ALMA at least two different DAOs have been implemented: an SQL database DAO using Hibernate; and a publisher DAO that sends data to an ActiveMQ queue, which can then be consumed by different processes to persist data in various ways (e.g. plain text documents, MongoDB, trending engines, etc.). Further, tools to access monitoring data in an efficient way and produce trending statistics are desirable to add statistical value.
-* **Sponsor:** _TBD_
-* **Priority:** _TBD_
-* **Issue Id:** _TBD_
-
 #### Provide ACS component code generation for all supported languages
 * **Description:** Extend existing code generation engines (from 3rd party repositories) to all ACS-supported programming languages (Java, Python, C++); in particular code generation based on UML class and state machine models. Provide a code generation engine for characteristic components to expose hardware interfaces (translated into XML spreadsheets) through BACI properties.
 * **Motivation:** Code generation can significantly accelerate the ACS component development process and lower the learning curve by hiding certain complexities and repetitive lines of code from the developer. It can also provide a skeleton implementation based on a UML model, similar to what modern modeling tools and IDEs provide. Successful usage of custom code generation at ALMA and AIRUB have shown this in practice.
@@ -76,6 +69,13 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
 * **Issue Id:** [#24](https://github.com/ACS-Community/ACS/issues/24)
+
+#### Provide monitoring database support and access tools
+* **Description:** Implement efficient database support for the current BACI property monitor collector/blobber interfaces. Provide easy to use tools to access monitoring data, both for small and large deployment scenarios. 
+* **Motivation:** ACS provides a generic monitor collector mechanism for C++ containers to process any type of BACI values in regular intervals and make them available as "blobs" to a subscribed blobber component (implemented in Java). A blobber can then store monitoring data through a generic DAO interface, which can be implemented using any desired persistence backend. In the case of ALMA at least two different DAOs have been implemented: an SQL database DAO using Hibernate; and a publisher DAO that sends data to an ActiveMQ queue, which can then be consumed by different processes to persist data in various ways (e.g. plain text documents, MongoDB, trending engines, etc.). Further, tools to access monitoring data in an efficient way and produce trending statistics are desirable to add statistical value.
+* **Sponsor:** _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_
 
 #### Add generic TMCDB-like support and tools
 * **Description:** Create a generic and extensible configuration database that can be stored in SQL tables and modified through a comprehensive GUI. Use ALMA's "Telescope Monitor and Control Database" (TMCDB) and TMCDB Explorer GUI as main reference.
