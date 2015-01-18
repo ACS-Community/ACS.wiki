@@ -1,5 +1,5 @@
 ### ACS Community Board Meetings
-* ACB Meeting #2 - _Date TBD_
+* [ACB Meeting #2](ACB-Meeting-%232) - _Date TBD_
 * [ACB Meeting #1](ACB-Meeting-%231) - Dec 16, 2014
 
 ### Community Control Board Meetings
