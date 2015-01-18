@@ -5,9 +5,10 @@
 #### Other Wiki topics
 - [Repository Contents](Repository Contents)
 - [Community Users](Community Users)
+- [Project Proposals](Project-Proposals)
+- [Community Board Meetings](Board Meetings)
 - [ALMA Resources](ALMA Resources)
 - [Git User Guide](Git User Guide)
-- [Community Board Meetings](Board Meetings)
 
 #### Community maintained services and resources
 - [Official source code](https://github.com/ACS-Community/ACS)
@@ -20,4 +21,3 @@
 
 #### Coming soon...
 - [Official Binaries](Official Binaries)
-- [Project Proposals](Project-Proposals)
