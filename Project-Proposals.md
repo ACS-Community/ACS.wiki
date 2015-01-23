@@ -112,4 +112,18 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Priority:** _TBD_
 * **Issue Id:** _TBD_
 
+#### Add DESY Port of TMCDB to MySQL to ACS
+* **Description:** The TMCDB as developed for ALMA is supported on two databases, hsqldb, a lightweight java rdbms suitable for unit testing or small installations, and Oracle, an expensive commercial DB chosen for ALMA production use. MySQL is an open-source alternative to Oracle, and in view of the unsuitability of Oracle (or probably any standard RDBMS) for the storage and retrieval of time-series (monitor) data, probably sufficient for most configuration uses.
+* **Motivation:** The cost of an Oracle installation is prohibitive for all but the most generously funded installations/projects. The implementation has already been done, and would need only to be reviewed and tested by the community.
+* **Sponsor:** Proposed by Joseph Schwarz; implementation done by Khushbu Verma of DESY.
+* **Priority:** TBD
+* **Issue Id:** TBD
+
+#### Port ACS to Java 8
+* **Description:** Make ACS compatible with the latest release of the JDK, Java 8.
+* **Motivation:** New features in Java, such as lambda functions, as well as new functionality for GUIs in JavaFX are part of this release. Oracle has announced that it will soon stop issuing updates for the Java 7 SDK; in general, being compatible with the latest JDK is desirable (for example, Java 9 is scheduled to add module support to Java, which is very desirable). I run ACS without problems with the latest JDK 8 update, but building ACS fails on the compilation of JacORB 3.4; the problem has been fixed in JacORB 3.5, and merging that version into ACS _might_ be all that is required.
+* **Sponsor:** Proposing: J. Schwarz; Sponsoring: TBD
+* **Priority:** TBD.
+* **Issue Id:** _Where is this project being developed? ([Link to issue tracker](https://github.com/ACS-Community/ACS/issues/X))_
+
 ***
