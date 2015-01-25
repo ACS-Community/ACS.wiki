@@ -28,6 +28,13 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Priority:** _TBD_
 * **Issue Id:** [#5](https://github.com/ACS-Community/ACS/issues/5)
 
+#### Port ACS to Java 8
+* **Description:** Make ACS compatible with the latest release of the JDK, Java 8.
+* **Motivation:** New features in Java, such as lambda functions, as well as new functionality for GUIs in JavaFX are part of this release. Oracle has announced that it will soon stop issuing updates for the Java 7 SDK; in general, being compatible with the latest JDK is desirable (for example, Java 9 is scheduled to add module support to Java, which is very desirable). ACS has been tested to works without problems with the latest JDK 8 update, but building ACS fails on the compilation of JacORB 3.4; the problem has been fixed in JacORB 3.5, and merging that version into ACS _might_ be all that is required.
+* **Sponsor:** Proposing: J. Schwarz; Sponsoring: _TBD_
+* **Priority:** _TBD_
+* **Issue Id:** _TBD_
+
 #### Port ACS to other platforms
 * **Description:** Port ACS to platforms other than RHEL-compatible Linux distributions, such as other Linux distributions ([Fedora](https://github.com/tstaig/ACS/tree/FedoraPort), [Ubuntu](https://github.com/javarias/ACS/tree/ubuntu-port), [Debian](https://github.com/labarbas/ACS/tree/debian-port)), Apple OSX and MS Windows. Support for 32bits and/or 64bits architectures should be considered in each case. This task must include a plan to maintain compatibility for latest OS releases and the support on one or more build servers (i.e. automated execution of builds and tests and availability of a binary repository).
 * **Motivation:** Different projects have expressed an interested in using ACS on other platforms.
@@ -78,11 +85,13 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Issue Id:** _TBD_
 
 #### Add generic TMCDB-like support and tools
-* **Description:** Create a generic and extensible configuration database that can be stored in SQL tables and modified through a comprehensive GUI. Use ALMA's "Telescope Monitor and Control Database" (TMCDB) and TMCDB Explorer GUI as main reference.
-* **Motivation:** ACS provides an XML configuration database (CDB), which is very well suited for relatively small deployments. However, larger systems may benefit from an SQL-based database and corresponding access tools. While ALMA's TMCDB has proven to be a practical solution, it has many ALMA-specific parts and partially shared with other observatory subsystems. Other projects have an interest in using a TMCDB-like solution and have advanced in adapting the relevant parts for their usage.
-* **Sponsor:** _TBD_
+* **Description:** Create a generic and extensible configuration database that can be stored in SQL tables and modified through a comprehensive GUI. Additionally, an open-source backend, such as MySQL should be supported. Use ALMA's "Telescope Monitor and Control Database" (TMCDB) and TMCDB-Explorer GUI as main reference.
+* **Motivation:** ACS provides an XML configuration database (CDB), which is well suited for relatively small deployments. The TMCDB as developed for ALMA is supported on two database backends, hsqldb, a lightweight java rdbms suitable for unit testing or small installations, and Oracle, an expensive commercial DB chosen for ALMA production use. MySQL is an open-source alternative to Oracle, and in view of the unsuitability of Oracle (or probably any standard RDBMS) for the storage and retrieval of time-series (monitor) data, probably sufficient for most configuration uses.
+Systems of all sizes may benefit from an SQL-based database and corresponding access tools. While ALMA's TMCDB has proven to be a practical solution, it has many ALMA-specific parts and partially shared with other observatory subsystems.
+Other users have an interest in using a TMCDB-like solution and have advanced in adapting the relevant parts for their needs.
+* **Sponsor:** Proposed by Joseph Schwarz and Matias Mora.
 * **Priority:** _TBD_
-* **Issue Id:** _TBD_
+* **Issue Id:** [#28](https://github.com/ACS-Community/ACS/issues/28) _(partial)_
 
 #### Component call interceptors
 * **Description:**  Provide "tight" container implementations in C++ and Python. Review and integrate the current C++ implementation (from 3rd party repository).
@@ -111,19 +120,5 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Sponsor:** _TBD_
 * **Priority:** _TBD_
 * **Issue Id:** _TBD_
-
-#### Add DESY Port of TMCDB to MySQL to ACS
-* **Description:** The TMCDB as developed for ALMA is supported on two databases, hsqldb, a lightweight java rdbms suitable for unit testing or small installations, and Oracle, an expensive commercial DB chosen for ALMA production use. MySQL is an open-source alternative to Oracle, and in view of the unsuitability of Oracle (or probably any standard RDBMS) for the storage and retrieval of time-series (monitor) data, probably sufficient for most configuration uses.
-* **Motivation:** The cost of an Oracle installation is prohibitive for all but the most generously funded installations/projects. The implementation has already been done, and would need only to be reviewed and tested by the community.
-* **Sponsor:** Proposed by Joseph Schwarz; implementation done by Khushbu Verma of DESY.
-* **Priority:** TBD
-* **Issue Id:** TBD
-
-#### Port ACS to Java 8
-* **Description:** Make ACS compatible with the latest release of the JDK, Java 8.
-* **Motivation:** New features in Java, such as lambda functions, as well as new functionality for GUIs in JavaFX are part of this release. Oracle has announced that it will soon stop issuing updates for the Java 7 SDK; in general, being compatible with the latest JDK is desirable (for example, Java 9 is scheduled to add module support to Java, which is very desirable). I run ACS without problems with the latest JDK 8 update, but building ACS fails on the compilation of JacORB 3.4; the problem has been fixed in JacORB 3.5, and merging that version into ACS _might_ be all that is required.
-* **Sponsor:** Proposing: J. Schwarz; Sponsoring: TBD
-* **Priority:** TBD.
-* **Issue Id:** _Where is this project being developed? ([Link to issue tracker](https://github.com/ACS-Community/ACS/issues/X))_
 
 ***
