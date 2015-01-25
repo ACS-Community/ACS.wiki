@@ -9,7 +9,7 @@
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
 
 ## Agenda
-* ACS Community status.
+* ACS Community status and update on previews action items.
 * Define community's development priorities within project proposals.
    * Define highest feasibility+impact project to be implemented in the short term.
    * Suggest release plan to CCB.
