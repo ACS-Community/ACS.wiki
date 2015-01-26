@@ -47,7 +47,7 @@ Every patch submission integration request will be peer-reviewed and tested prio
 
 ### Community Control Board (CCB)
 **Current CCB members (November 2014 to November 2015):**
-* [Jorge Avarias (NRAO)](https://github.com/javarias)
+* [Jorge Avarias (NRAO)](https://github.com/javarias) - **Board Chair**
 * [Rafael Hiriart (NRAO)](https://github.com/rhiriart)
 * [Joseph Schwarz (ASTRI)](https://github.com/jhschwarz)
 * [Tomas Staig (ALMA)](https://github.com/tstaig)
