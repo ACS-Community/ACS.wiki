@@ -47,6 +47,5 @@
 * Does it make sense to merge ACS contributed code into github? If yes, how do we proceed?
   * Yes, we should put the contributions as they are, in a different repository. Then, some effort should be spent to build the contributions with the latest ACS community version.
 
-
 * **Joe** asks whether this is the right place to talk about future projects.
  * **Joe** talked about the progress **Khushbu** has done porting TMCDB to MySQL. Currently the improvements is being reviewed by Alessandro.
