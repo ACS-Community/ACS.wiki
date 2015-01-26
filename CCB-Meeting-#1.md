@@ -49,4 +49,4 @@
 
 
 * **Joe** asks whether this is the right place to talk about future projects.
-  * **Joe** talked about the progress **Khushbu** has done porting TMCDB to MySQL. Currently the improvements is being reviewed by Alessandro.
+ * **Joe** talked about the progress **Khushbu** has done porting TMCDB to MySQL. Currently the improvements is being reviewed by Alessandro.
