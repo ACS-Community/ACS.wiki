@@ -1,6 +1,6 @@
 * **Date:** _TBD_
 * **Location:** Skype
-* **Attendees:** Alessandro Caproni, Jorge Ibsen, Matthias Fuessling, Matias Mora, Guillermo Gimenez
+* **Attendees:** Alessandro Caproni, Jorge Ibsen, Matthias Fuessling, Matias Mora, Guillermo Gimenez, _Jorge Avarias (as CCB Chair)_
 
 ## Pre-meeting Homework
 * Review [previous meeting minutes and action items](https://github.com/ACS-Community/ACS/wiki/ACB-Meeting-%231).
@@ -11,7 +11,7 @@
 ## Agenda
 * ACS Community status and update on previews action items.
 * Define community's development priorities within project proposals.
-   * Define highest feasibility+impact project to be implemented in the short term.
+   * Define highest feasibility+impact project(s) to be implemented in the short term.
    * Suggest release plan to CCB.
 * Summary:
  * Action items.
