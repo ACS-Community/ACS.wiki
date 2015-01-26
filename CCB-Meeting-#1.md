@@ -24,7 +24,7 @@
 * Does it make sense to merge ACS contributed code into github? If yes, how do we proceed?
 
 ## Minutes
-*Absents: Tomas Staig, Rafael Hiriart
+* Absents: Tomas Staig, Rafael Hiriart
 
 * Starting with comments about the CCB guidelines draft.
   * **Joe**: The override decision part of the guideline is too generic, ot should be focused in the main acs community repository. **AI Jorge** The document needs to be modified.
@@ -43,8 +43,10 @@
 * ACS Community releases
   * Not clear yet when we do releases.
 * Write a draft to formalize the way how to give progress updates to the community.
-  * The acs-community announcement list is good enough. The updates should be done only for big announcements. Technical discussion should be carried on the tickets.
+  * The acs-community announcement list is good enough. The updates should be done only for announcements. Technical discussion should be carried on the tickets.
+* Does it make sense to merge ACS contributed code into github? If yes, how do we proceed?
+  * Yes, we should put the contributions as they are, in a different repository. Then, some effort should be spent to build the contributions with the latest ACS community version.
 
 
 * **Joe** asks whether this is the right place to talk about future projects.
-  * **Joe** talk about the progress **Khushbu** has done porting TMCDB to MySQL. 
+  * **Joe** talked about the progress **Khushbu** has done porting TMCDB to MySQL. Currently the improvements is being reviewed by Alessandro.
