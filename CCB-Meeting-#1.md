@@ -1,6 +1,6 @@
-* **Date:** TBD
+* **Date:** Fr Jan 23rd 2015, 15:30 UTC
 * **Location:** Skype
-* **Attendees:** Jorge Avarias, Rafael Hiriart, Joseph Schwarz, Tomas Staig, Khushbu Verma, _Matias Mora (representing ACB)_
+* **Attendees:** Jorge Avarias, Joseph Schwarz, Khushbu Verma, _Matias Mora (representing ACB)_
 
 ## Pre-meeting Homework
 * Review [ACS community organization outline](https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization), specifically the CCB organization.
@@ -39,6 +39,7 @@
 * Merging patches from ALMA
   * **Joe** suggests to integrate the patches as soon they are released
   * **Jorge** says that he want to wait until the are at least validated in ALMA
+  * **Matias** suggests that patches can be merged as soon as available to the community Trunk to make them available to interested parties, while stable community releases should only contain exhaustively tested patches.
   * **AI Jorge** to ask to other acs community interested parties what versions of ACS they are using, and how likely they will use the newest ACS release as soon it is available.
 * ACS Community releases
   * Not clear yet when we do releases.
