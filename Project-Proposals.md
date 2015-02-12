@@ -20,7 +20,7 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Motivation:** New features in Java, such as lambda functions, as well as new functionality for GUIs in JavaFX are part of this release. Oracle has announced that it will soon stop issuing updates for the Java 7 SDK; in general, being compatible with the latest JDK is desirable (for example, Java 9 is scheduled to add module support to Java, which is very desirable). ACS has been tested to works without problems with the latest JDK 8 update, but building ACS fails on the compilation of JacORB 3.4; the problem has been fixed in JacORB 3.5, and merging that version into ACS _might_ be all that is required.
 * **Sponsor:** Proposing: J. Schwarz; Sponsoring: _TBD_
 * **Priority:** High (desirable in the short-term)
-* **Issue Id:** _TBD_
+* **Issue Id:** [#30](https://github.com/ACS-Community/ACS/issues/30)
 
 #### Extend ACS compatibility for hardware interfacing
 * **Description:** Provide a community-supported code base for DevIO hardware drivers (e.g. CAN, OPC UA). Consolidate already existing contributions. Provide support for Linux RT Preemptive as an alternative for the (proprietary) RTAI support.
@@ -81,21 +81,21 @@ Other users have an interest in using a TMCDB-like solution and have advanced in
 * **Motivation:** Code generation can significantly accelerate the ACS component development process and lower the learning curve by hiding certain complexities and repetitive lines of code from the developer. It can also provide a skeleton implementation based on a UML model, similar to what modern modeling tools and IDEs provide. Successful usage of custom code generation at ALMA and AIRUB have shown this in practice.
 * **Sponsor:** ACB (general ACS usability)
 * **Priority:** Medium
-* **Issue Id:** _TBD_
+* **Issue Id:** [#20](https://github.com/ACS-Community/ACS/issues/20) _(partial)_
 
 #### Provide monitoring database support and access tools
 * **Description:** Implement efficient database support for the current BACI property monitor collector/blobber interfaces. Provide easy to use tools to access monitoring data, both for small and large deployment scenarios. 
 * **Motivation:** ACS provides a generic monitor collector mechanism for C++ containers to process any type of BACI values in regular intervals and make them available as "blobs" to a subscribed blobber component (implemented in Java). A blobber can then store monitoring data through a generic DAO interface, which can be implemented using any desired persistence backend. In the case of ALMA at least two different DAOs have been implemented: an SQL database DAO using Hibernate; and a publisher DAO that sends data to an ActiveMQ queue, which can then be consumed by different processes to persist data in various ways (e.g. plain text documents, MongoDB, trending engines, etc.). Further, tools to access monitoring data in an efficient way and produce trending statistics are desirable to add statistical value.
 * **Sponsor:** M. Fuessling
 * **Priority:** Medium
-* **Issue Id:** _TBD_
+* **Issue Id:** [#20](https://github.com/ACS-Community/ACS/issues/20) _(partial)_
 
 #### Provide asynchronous calls for all supported languages
 * **Description:** Implement an asynchronous call engine that is component/container independent. The engine should be generic enough to support any kind of callbacks (derived from the Callback interface), not only ACS callbacks.
 * **Motivation:** Currently only limited support for asynchronous IDL method calls exists in C++ and Java. To provide consistency and ease of maintenance, a more complete and generic approach should be provided.
 * **Sponsor:** ACB (language consistency)
 * **Priority:** Medium
-* **Issue Id:** _TBD_
+* **Issue Id:** [#31](https://github.com/ACS-Community/ACS/issues/31) _(partial)_
 
 ***
 ### Low Priority
@@ -119,14 +119,14 @@ Other users have an interest in using a TMCDB-like solution and have advanced in
 * **Motivation:** Currently only the Java container has a "tight" implementation (i.e. allows to intercepts all function calls), using dynamic proxy interfaces. C++ and Python containers are only "porous" (i.e. forwards all functional calls directly to the component implementation objects). Some advantages of providing call interceptors for all supported languages are: (1) error traces could contain more complete messages (e.g. set the SourceObject filed); (2) the component initialization model could be changed freely (i.e. simplify init dependency issues); (3) provide more complete log information, which would allow to trace actions triggered from high-level components/GUIs through the system.
 * **Sponsor:** ACB (language consistency)
 * **Priority:** Low
-* **Issue Id:** _TBD_ 
+* **Issue Id:** [#20](https://github.com/ACS-Community/ACS/issues/20), [#31](https://github.com/ACS-Community/ACS/issues/31) _(partial)_
 
 #### Complete Python API to match other languages' capabilities
 * **Description:** Review the Python API and identify missing capabilities compared to other ACS-supported languages. Add missing capabilities.
 * **Motivation:** The Python API is not as complete as the C++ and Java APIs, mainly because of the rather limited use of Python components in existing projects. Capabilities like e.g. repeat guards are missing and should be provided to allow a more intensive usage of Python containers/components.
 * **Sponsor:** ACB (language consistency)
 * **Priority:** Low
-* **Issue Id:** _TBD_
+* **Issue Id:** [#31](https://github.com/ACS-Community/ACS/issues/31)
 
 ***
 ### New/Unclassified
