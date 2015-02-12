@@ -23,7 +23,7 @@ Note that this is an intermediate staging area to pitch ideas and seek initial i
 * **Issue Id:** [#30](https://github.com/ACS-Community/ACS/issues/30)
 
 #### Extend ACS compatibility for hardware interfacing
-* **Description:** Provide a community-supported code base for DevIO hardware drivers (e.g. CAN, OPC UA). Consolidate already existing contributions. Provide support for Linux RT Preemptive as an alternative for the (proprietary) RTAI support.
+* **Description:** Provide a community-supported code base for DevIO hardware drivers (e.g. CAN, OPC UA). Consolidate already existing contributions. Provide support for Linux RT Preempt as an alternative for the (proprietary) RTAI support.
 * **Motivation:** Everybody using a control framework needs to interface with hardware devices at some point. ACS provides the DevIO layer to implement hardware drivers accessible through BACI. The implementations already tested by projects using ACS are key piece of software to be shared among projects using the same type of protocols. In particular, extending the support for commonly used hardware protocols is a fundamental part of facilitating the usage of ACS.
 * **Sponsor:** ACB (general ACS usability)
 * **Priority:** High
