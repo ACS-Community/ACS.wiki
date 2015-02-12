@@ -50,7 +50,7 @@ Other users have an interest in using a TMCDB-like solution and have advanced in
 * **Motivation:** Integrated Development Environments (IDEs) ease the development of code in general and within complex frameworks in particular. They also have the potential to lower the learning curve of newcomers. While ACS ships Eclipse as its default IDE, it does not currently provide any integration. A working prototype of a [Java plugin for Eclipse](https://github.com/javarias/acsJava-EclipsePlugin) is currently available from a third-party repository.
 * **Sponsor:** ACB (general ACS usability)
 * **Priority:** High
-* **Issue Id:** _TBD_
+* **Issue Id:** [#32](https://github.com/ACS-Community/ACS/issues/32)
 
 ***
 ### Medium Priority
