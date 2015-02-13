@@ -5,6 +5,11 @@ The **Community Control Board** is responsible for suggesting feasible project i
 
 Note that this is an intermediate staging area to pitch ideas and seek initial interest and support. Any projects that have been reviewed by the ACB and/or are already being developed should be consolidated in an associated [issue ticket](https://github.com/ACS-Community/ACS/issues). Depending on the complexity and scope, one project proposal could eventually be consolidated into more than one individual task.
 
+* Go to [High Priority Projects](#high-priority)
+* Go to [Medium Priority Projects](#medium-priority)
+* Go to [Low Priority Projects](#low-priority)
+* Go to [New/Unclassifies Projects](#newunclassified)
+
 #### Template Project Title
 * **Description:** _What is this project about and what are its goals?_
 * **Motivation:** _Why is this project relevant?_
