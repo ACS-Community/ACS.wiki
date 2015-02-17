@@ -11,13 +11,10 @@
 - [Git User Guide](Git User Guide)
 
 #### Community maintained services and resources
-- [Official source code](https://github.com/ACS-Community/ACS)
+- [Official Source Code](https://github.com/ACS-Community/ACS)
+- [Official Binaries](Official Binaries)
 - [Wiki](https://github.com/ACS-Community/ACS/wiki)
 - [Issue Tracking](https://github.com/ACS-Community/ACS/issues)
 - [Document repository](https://github.com/ACS-Community/documents)
 - [ACS Course material](https://github.com/ACS-Community/ACS-Workshop/wiki)
 - [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
-- [Build and test server](http://lc-ip92.inf.utfsm.cl/)
-
-#### Coming soon...
-- [Official Binaries](Official Binaries)
