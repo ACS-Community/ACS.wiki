@@ -1,12 +1,12 @@
 ### Welcome to the official ACS Community Wiki!
 
-**Start here: [Community Organization](ACS-Community-Organization)**
+**Start here: [Community Organization](https://github.com/ACS-Community/admin/wiki/ACS-Community-Organization)**
 
 #### Other Wiki topics
 - [Repository Contents](Repository Contents)
 - [Community Users](Community Users)
 - [Project Proposals](Project-Proposals)
-- [Community Board Meetings](Board Meetings)
+- [Community Board Meetings](https://github.com/ACS-Community/admin/wiki/Board-Meetings)
 - [ALMA Resources](ALMA Resources)
 - [Git User Guide](Git User Guide)
 
