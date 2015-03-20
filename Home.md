@@ -18,3 +18,6 @@
 - [Document repository](https://github.com/ACS-Community/documents)
 - [ACS Course material](https://github.com/ACS-Community/ACS-Workshop/wiki)
 - [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
+
+
+[![Build Status](http://lc-ip92.inf.utfsm.cl/buildStatus/icon?job=ACS)](http://lc-ip92.inf.utfsm.cl/job/ACS/)
