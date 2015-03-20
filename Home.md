@@ -20,4 +20,4 @@
 - [Announcement mailing list](https://groups.google.com/forum/#!forum/acs-community-announce)
 
 
-[![Build Status](http://lc-ip92.inf.utfsm.cl/buildStatus/icon?job=ACS)](http://lc-ip92.inf.utfsm.cl/job/ACS/)
+ACS master branch build: [![Build Status](http://lc-ip92.inf.utfsm.cl/buildStatus/icon?job=ACS)](http://lc-ip92.inf.utfsm.cl/job/ACS/)
