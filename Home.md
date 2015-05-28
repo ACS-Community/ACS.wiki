@@ -6,7 +6,7 @@
 - [Repository Contents](Repository Contents)
 - [Community Users](Community Users)
 - [Project Proposals](Project-Proposals)
-- [Ongoing Project](Ongoing-Proposals)
+- [Ongoing Project](Ongoing-Projects)
 - [Community Board Meetings](https://github.com/ACS-Community/admin/wiki/Board-Meetings)
 - [ALMA Resources](ALMA Resources)
 - [Git User Guide](Git User Guide)
