@@ -3,3 +3,5 @@ Official builds of the ACS Community repository Trunk are provided by a [Jenkins
 ### Mirror Sites
 * [UTFSM University](http://lc-ip92.inf.utfsm.cl/userContent/)
 * [LLAMA Observatory](http://www.llamaobservatory.org/%7Eacs-mirror/build/)
+
+## Universidad de la Frontera (UFRO) buildarm setup
