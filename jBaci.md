@@ -25,8 +25,12 @@ Currently the BACI specification has an implementation in C++, this was done in 
    1. Developed code must be according to the ACS community standards, therefore the results may result in a contribution to the ACS community.
 
 ## Planning
-
-
+|\# | Milestone/Deliverable | Planned Completion Date | Status |
+|---|-----------------------|-------------------------|:------:|
+| 1 | Documentation of the requirements for this project and preparation of the environment/machine | End of week 2 | **PENDING** |
+| 2 | Documentation of the proposed solution | End of week 3 | **PENDING**|
+| 3 | Implementation and testing | End of week 6 | **PENDING**|
+| 4 | Presentation for ADC Software Group and documentation on twiki page | End of week 8 | **PENDING**| 
 
 ## Worklogs
 
