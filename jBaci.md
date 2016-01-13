@@ -34,7 +34,9 @@ Currently the BACI specification has an implementation in C++, this was done in 
 
 ## Worklogs
 01/11/2015 Ubuntu & VirtualBox installation.
+
 01/12/2015 CentOS 6.7 installation on virtual machine. ACS required packages downloaded and installed. 
+
 01/13/2015 ACS pre-installation procedures. ACS successfully installed and started.
 
 ## Additional Info
