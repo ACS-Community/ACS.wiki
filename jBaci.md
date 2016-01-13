@@ -37,7 +37,7 @@ Currently the BACI specification has an implementation in C++, this was done in 
 
 01/12/2015    CentOS 6.7 installation on virtual machine. ACS required packages downloaded and installed. 
 
-01/13/2015    ACS pre-installation procedures. ACS successfully installed and started.
+01/13/2015    Additional ACS pre-installation procedures. ACS successfully installed and started.
 
 ## Additional Info
 * [ESO's ALMA BACI specification](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/ACS_Basic_Control_Interface_Specification.pdf) 
