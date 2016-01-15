@@ -32,13 +32,29 @@ Currently the BACI specification has an implementation in C++, this was done in 
 | 3 | Implementation and testing | End of week 6 | **PENDING**|
 | 4 | Presentation for ADC Software Group and documentation on twiki page | End of week 8 | **PENDING**| 
 
-## Worklogs
-01/11/2015    Ubuntu & VirtualBox installation.
+##  Worklogs
+#### 2016/01/11
+1. Ubuntu & VirtualBox installed.
 
-01/12/2015    CentOS 6.7 installation on virtual machine. ACS required packages downloaded and installed. 
+#### 2016/01/12 
+1. CentOS 6.7 installed on virtual
+2. ACS required packages downloaded and installed. 
 
-01/13/2015    Additional ACS pre-installation procedures. ACS successfully installed and started.
+#### 2016/01/13 
+1. Additional ACS pre-installation procedures.
+2. ACS version 2015.2 successfully installed and started.
 
+#### 2016/01/14
+1. Bugs found on ACS version 2015.2.
+ 1. Unable to run more than one ACS Instance at the same time.
+ 2. Unable to start more than one container.
+ 3. After invoking 'acsStop' the lock file is not deleted.
+2. ACS version 2014.6 installed.
+
+#### 2016/01/15
+1. Eclipse installed.
+2. jBaci project configured.
+ 
 ## Additional Info
 * [ESO's ALMA BACI specification](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/ACS_Basic_Control_Interface_Specification.pdf) 
 * [Outdated documentation of supported BACI types](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/ACS_Supported_BACI_Types.pdf) 
