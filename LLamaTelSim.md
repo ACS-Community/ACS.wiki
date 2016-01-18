@@ -40,4 +40,4 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 |4	|Presentation for ADC Software Group and documentation on twiki page	|End of week 8	|:red_circle:|
 
 ## Links
-* LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
+* ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
