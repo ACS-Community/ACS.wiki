@@ -46,7 +46,12 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 2. Install virtual machine.
 
 ###2016-01-19
-1. ...
+1. Read document "ALMA Software Development Tools and
+Integration Guidelines"
+2. Creation and configuration INTROOT.
+3. Compilation of "ARCHIVES, ICD and CONTROL".
 
+###2016-01-20
+1. ...
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
