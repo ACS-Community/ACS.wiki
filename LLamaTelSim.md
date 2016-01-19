@@ -41,7 +41,7 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 
 ## Worklogs
 
-#2016-01-18
+###2016-01-18
 1. Read documentation about acs.
 2. Install virtual machine.
 
