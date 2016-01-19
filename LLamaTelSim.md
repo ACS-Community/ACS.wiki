@@ -39,5 +39,13 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 |3	|Implementation of the prototype	|End of week 6	|:red_circle:|
 |4	|Presentation for ADC Software Group and documentation on twiki page	|End of week 8	|:red_circle:|
 
+## Worklogs
+
+2016-01-18
+1. Read documentation about acs.
+2. Install virtual machine.
+
+2016-01-19
+
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
