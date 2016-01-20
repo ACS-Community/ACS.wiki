@@ -65,7 +65,7 @@ Currently the BACI specification has an implementation in C++, this was done in 
 2. Printed jBaci UML.
 
 #### 2016/01/20
-1. Run jBaci old tests.
+1. Ran jBaci old tests.
 
 ## Additional Info
 * [ESO's ALMA BACI specification](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/ACS_Basic_Control_Interface_Specification.pdf) 
