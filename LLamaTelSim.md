@@ -42,7 +42,7 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 ## Worklogs
 
 ###2016-01-18
-1. Read documentation about acs.
+1. Read documentation about ACS.
 2. Install virtual machine.
 
 ###2016-01-19
@@ -51,8 +51,12 @@ Integration Guidelines"
 2. Creation and configuration INTROOT.
 3. Compilation of "ARCHIVES, ICD and CONTROL".
 
+###2016-01-20
+1. Read Document "Control Subsystem Design"
+
 ###2016-01-21
 1. Read Document "Control Subsystem Design"
+2. Read Document "Alma Telescope Monitor and Configuration Database"
 
 ###2016-01-22
 1. Read Document "Control Subsystem Design"
