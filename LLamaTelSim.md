@@ -51,7 +51,15 @@ Integration Guidelines"
 2. Creation and configuration INTROOT.
 3. Compilation of "ARCHIVES, ICD and CONTROL".
 
-###2016-01-20
+###2016-01-21
+1. Read Document "Control Subsystem Design"
+
+###2016-01-22
+1. Read Document "Control Subsystem Design"
+2. Read Document "Alma Telescope Monitor and Configuration Database"
+3. Install Llama virtual machine.
+
+###2016-01-25
 1. ...
 
 ## Links
