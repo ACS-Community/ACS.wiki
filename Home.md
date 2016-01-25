@@ -12,7 +12,7 @@
 - [Git User Guide](Git User Guide)
 
 #### Community maintained services and resources
-ACS master branch build: [![Build Status](http://lc-ip92.inf.utfsm.cl/buildStatus/icon?job=ACS)](http://lc-ip92.inf.utfsm.cl/job/ACS/)
+ACS master build status: [![Build Status](http://lc-ip92.inf.utfsm.cl/buildStatus/icon?job=ACS)](http://lc-ip92.inf.utfsm.cl/job/ACS/)
 
 - [Official Source Code](https://github.com/ACS-Community/ACS)
 - [Official Binaries](Official Binaries)
