@@ -63,8 +63,10 @@ Integration Guidelines"
 2. Read Document "Alma Telescope Monitor and Configuration Database"
 3. Install Llama virtual machine.
 
-###2016-01-25
-1. ...
+###2016-01-26
+1. Simulated the antenna with llama point zero coordinates 
+2. Read "ALMA Telescope Monitor and Configuration Database"
+3. Check the monitoring points
 
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
