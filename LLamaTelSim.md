@@ -67,7 +67,6 @@ Integration Guidelines"
 1. Simulated the antenna with llama point zero coordinates 
 2. Read "ALMA Telescope Monitor and Configuration Database"
 
-
 ###2016-01-27
 1. Check the monitoring points.
 2. Simulate the Antenna Mount and track different source of object.
@@ -75,6 +74,9 @@ Integration Guidelines"
 ###2016-01-28
 1. Read the "Device Driver code Generation Framework".
 2. Download and install office 2003 to edit the spreadsheet document for the M&C points.
+
+###2016-01-29
+1. ...
 
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
