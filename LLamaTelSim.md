@@ -66,10 +66,12 @@ Integration Guidelines"
 ###2016-01-26
 1. Simulated the antenna with llama point zero coordinates 
 2. Read "ALMA Telescope Monitor and Configuration Database"
-3. Check the monitoring points
+
 
 ###2016-01-27
-1.
+1.Check the monitoring points
+2.Simulate Mount  and track  different object sources
+
 
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
