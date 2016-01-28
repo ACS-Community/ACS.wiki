@@ -69,8 +69,8 @@ Integration Guidelines"
 
 
 ###2016-01-27
-1.Check the monitoring points
-2.Simulate Mount  and track different object sources
+1.Check the monitoring points.
+2.Simulate Mount  and track different object sources.
 
 
 ## Links
