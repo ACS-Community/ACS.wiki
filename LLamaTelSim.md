@@ -71,7 +71,7 @@ Integration Guidelines"
 ###2016-01-27
 1.Check the monitoring points.
 
-2.Simulate Mount  and track different source object.
+2.Simulate the Antenna Mount and track different source of object.
 
 
 ## Links
