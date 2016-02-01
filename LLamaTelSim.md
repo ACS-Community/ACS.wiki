@@ -76,7 +76,10 @@ Integration Guidelines"
 2. Download and install office 2003 to edit the spreadsheet document for the M&C points.
 
 ###2016-01-29
-1. ...
+1. ....
 
+###2016-02-01
+1.Reporting requirements for the TMCDB.
+2.Start making the Spreadsheet for the Mount vertex.
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
