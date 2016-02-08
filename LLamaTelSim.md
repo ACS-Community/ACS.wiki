@@ -46,8 +46,7 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 2. Install virtual machine.
 
 ###2016-01-19
-1. Read document "ALMA Software Development Tools and
-Integration Guidelines"
+1. Read document "ALMA Software Development Tools and Integration Guidelines"
 2. Creation and configuration INTROOT.
 3. Compilation of "ARCHIVES, ICD and CONTROL".
 
@@ -63,6 +62,10 @@ Integration Guidelines"
 2. Read Document "Alma Telescope Monitor and Configuration Database"
 3. Install Llama virtual machine.
 
+###2016-01-25
+1. Convert the coordinates given by Llama to spherical coordinates.
+2. Still reading documentation.
+
 ###2016-01-26
 1. Simulated the antenna with llama point zero coordinates 
 2. Read "ALMA Telescope Monitor and Configuration Database"
@@ -73,13 +76,23 @@ Integration Guidelines"
 
 ###2016-01-28
 1. Read the "Device Driver code Generation Framework".
-2. Download and install office 2003 to edit the spreadsheet document for the M&C points.
+2. Install office 2003
 
 ###2016-01-29
-1. ....
+1. Start to edit the spreadsheet document for the M&C points.
 
 ###2016-02-01
-1.Reporting requirements for the TMCDB.
+1. Read documentation about the TMCDB.
+
+###2016-02-03
+1. Reporting requirements for the TMCDB.
+
+###2016-02-04
+1. Edit the spreadsheet document.
+
+###2016-02-05
+1. Presentation to the software team showing the progress.
+2. Finish to edit the spreadsheet document.
 
 2.Start making the Spreadsheet for the Mount vertex.
 ## Links
