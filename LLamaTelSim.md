@@ -94,6 +94,8 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 1. Presentation to the software team showing the progress.
 2. Finish to edit the spreadsheet document.
 
-2.Start making the Spreadsheet for the Mount vertex.
+###2016-02-08
+1. ...
+
 ## Links
 * ICD LLAMA Vertex Antenna link: https://drive.google.com/open?id=0B6UKXXqsUcAKWEVld3NDV0UyTkE
