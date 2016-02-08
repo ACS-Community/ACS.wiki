@@ -34,7 +34,7 @@ Each project goal (1 and 2) will be treat separately, in other words, the delive
 
 |#	|Milestone/Deliverable|	Planned Completion Date|	Status|
 |---|---|---|---|
-|1	|Documentation of the requirements for this project	|Middle of week 2	|:green_circle: |
+|1	|Documentation of the requirements for this project	|Middle of week 2	|:red_circle: |
 |2	|Documentation of the proposed solution	|End of week 3	|:red_circle:|
 |3	|Implementation of the prototype	|End of week 6	|:red_circle:|
 |4	|Presentation for ADC Software Group and documentation on twiki page	|End of week 8	|:red_circle:|
