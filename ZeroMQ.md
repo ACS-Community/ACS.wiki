@@ -8,11 +8,11 @@ One of the services offered is the ACS Notification Channel based on CORBA Notif
 
 
 ### Acronyms
-ALMA: Atacama Large Millimeter/submillimeter Array
-ACS: ALMA Common Software
-0MQ: ZeroMQ
-DDS: Data Distribution Service
-TAO: The ACE ORB (open source CORBA implementation written entirely in C/C++)
+* ALMA: Atacama Large Millimeter/submillimeter Array
+* ACS: ALMA Common Software
+* 0MQ: ZeroMQ
+* DDS: Data Distribution Service
+* TAO: The ACE ORB (open source CORBA implementation written entirely in C/C++)
 
 
 ### Introduction
@@ -61,3 +61,4 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 ### Interesting links:
 * https://github.com/ACS-Community/ACS/issues/6 (Issue on ACS-Community)
 * http://zguide.zeromq.org/page:all (ZeroMQ Guide)
+* https://csrg.inf.utfsm.cl/twiki/pub/ACS/AlmaTheses/thesis-javarias08.pdf (Jorge Avaria Thesis)
