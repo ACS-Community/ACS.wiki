@@ -2,3 +2,4 @@
 * [ACS Mac Porting](AMP)
 * [jBaci review and implementation] (jBaci) [#24](https://github.com/ACS-Community/ACS/issues/24)
 * [LLAMA Telescope Simulator] (LLamaTelSim)
+* [ZeroMQ as an alternative to the CORBA Notification Service for ACS] (ZeroMQ)
