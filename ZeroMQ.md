@@ -55,7 +55,15 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 * Write on Wiki of ACS-Community
 
 #### 2016-04-05
-*
+* Read Documentation of the ZeroMQ
+
+### 2016-04-07
+* Study ZeroMQ - The Guide
+
+### 2016-04-08
+* Study ZeroMQ - The Guide
+
+### 2016-04-11
 
 
 ### Interesting links:
