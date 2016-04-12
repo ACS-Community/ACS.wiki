@@ -57,16 +57,20 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 #### 2016-04-05
 * Read Documentation of the ZeroMQ
 
-### 2016-04-07
+#### 2016-04-07
 * Study ZeroMQ - The Guide
 
-### 2016-04-08
+#### 2016-04-08
 * Study ZeroMQ - The Guide
 
-### 2016-04-11
+#### 2016-04-11
+* Study SOCKET API
+* Compile ACS on RPi
+
+#### 2016-04-12
 
 
-### Interesting links:
+## Interesting links:
 * https://github.com/ACS-Community/ACS/issues/6 (Issue on ACS-Community)
 * http://zguide.zeromq.org/page:all (ZeroMQ Guide)
 * https://csrg.inf.utfsm.cl/twiki/pub/ACS/AlmaTheses/thesis-javarias08.pdf (Jorge Avaria Thesis)
