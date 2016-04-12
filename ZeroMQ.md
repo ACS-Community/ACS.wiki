@@ -40,8 +40,8 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 | Milestone | Planned Completion Date | Status |
 | ------------- |:-------------:| -----:|
 | Read documentation of the requirements for this project | Week 0 | :ok: |
-| Become familiar with ZeroMQ framework | Week 1 | :hourglass_flowing_sand: |
-| Compare ZeroMQ and Notify Service interfaces | Week 2 | :negative_squared_cross_mark: |
+| Become familiar with ZeroMQ framework | Week 1 | :ok: |
+| Compare ZeroMQ and Notify Service interfaces | Week 2 | :hourglass_flowing_sand: |
 | Prototype design | Week 3 | :negative_squared_cross_mark: |
 | Implementation of ZeroMQ as test | Week 5 | :negative_squared_cross_mark: |
 | ZeroMQ integrated into the build system | week 8 | :negative_squared_cross_mark: |
@@ -70,7 +70,7 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 #### 2016-04-12
 
 
-## Interesting links:
+### Interesting links:
 * https://github.com/ACS-Community/ACS/issues/6 (Issue on ACS-Community)
 * http://zguide.zeromq.org/page:all (ZeroMQ Guide)
-* https://csrg.inf.utfsm.cl/twiki/pub/ACS/AlmaTheses/thesis-javarias08.pdf (Jorge Avaria Thesis)
+* https://csrg.inf.utfsm.cl/twiki/pub/ACS/AlmaTheses/thesis-javarias08.pdf (Jorge Avarias Thesis)
