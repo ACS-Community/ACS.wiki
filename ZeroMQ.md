@@ -65,9 +65,10 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 
 #### 2016-04-11
 * Study SOCKET API
-* Compile ACS on RPi
+* Try to compile ACS on Ubuntu for RPi
 
 #### 2016-04-12
+* Study Messaging Patterns
 
 
 ### Interesting links:
