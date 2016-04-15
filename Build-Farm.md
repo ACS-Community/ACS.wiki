@@ -1,0 +1,22 @@
+## Worklogs
+### 08/04/2016
+Centos nodes created, and configured
+
+### 10/04/2016
+Ubuntu and Jenkins/Mirror machine created, and Jenking installation ready
+
+### 11/04/2016
+Trying to compile ACS in Centos and Ubuntu. ExtProd compilation succesful, but ACS compilation throws some erros.
+
+### 12/04/2016
+Added a Centos Slave Node to Jenkins, creating a Test Project, but having some issues with github keys (used 'su jenkins ssh-keygen' to create one).
+Trying to build ACS with Jenkins, using twiki documentation to recreate buildfarm.
+Having problems cloning repo (default timeout is 10 minutes, changed to a bigger number)
+
+### 13/04/2016
+Centosx64 Node Sucessfully build.
+
+### 14/04/2016
+Trying to Build Centosx32 and Ubuntu 14.04 
+Centosx32 : Getting Failed in eventGUI. 
+Ubuntu 14.04: Getting Failed everywhere. Reading logs to find the erros.
