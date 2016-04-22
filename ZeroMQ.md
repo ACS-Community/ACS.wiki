@@ -48,6 +48,22 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 | Tests | Week 10 | :negative_squared_cross_mark: |
 | Write the thesis and Presentation | Week 12 | :negative_squared_cross_mark: 
 
+### Notes
+#### ZeroMQ
+* Framework able to carry atomic messages asynchronously. 
+* Avalaible for most SO (Linux, Windows, OSX) and support various programming languages (C, C++, Java, Python, Ruby,...) and comunication protocols (TCP, IPC, inproc, PGM, SOCKS5). 
+* Has it own communication protocol (ZMTP - ZeroMQ Message Transport Protocol), which describes how two pieces talk, over TCP or IPC. 
+* Works with different type of patterns (Pub-Sub, Request-Reply, Router-Dealer).
+
+#### Pub-Sub Pattern
+* Is used for one-to-many distribution of data or events from a single publisher to multiple subscribers.
+* 5[ms] to stablish connection between subscriber and publisher.
+* 1K messages for 1 [ms].
+* Subscriber always miss the first messages that the publisher sends.
+* Sub socket MUST set a subscription using zmq_setsockopt().
+* One subscriber can be connected to many publishers.
+* Recomendation: sub socket starts first and then the pub socket
+
 
 ### Worklogs
 #### 2016-04-04
@@ -65,11 +81,21 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 
 #### 2016-04-11
 * Study SOCKET API
-* Try to compile ACS on Ubuntu for RPi
+* Compile ACS on Ubuntu 
 
 #### 2016-04-12
 * Study Messaging Patterns
 
+#### 2016-04-15
+* Study Pub-Sub Pattern
+
+#### 2016-04-18
+* Study Advanced Pub-Sub Patterns
+
+### Next
+* Mapping and Pub-Sub Model
+* Requeriments Notification Channel for 0MQ
+* IDL files to 0MQ ?
 
 ### Interesting links:
 * https://github.com/ACS-Community/ACS/issues/6 (Issue on ACS-Community)
