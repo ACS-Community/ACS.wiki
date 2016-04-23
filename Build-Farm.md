@@ -33,4 +33,5 @@ Ubuntu 14.04: Getting Failed everywhere. Reading logs to find the erros.
 
 ### 22/04/2016
 Found some errors in Ubuntu-Port's buildDDS.log and buildEclipse.log, they have problems uncompressing the .tar.gz and .zip files, maybe they didn't downloaded well.
-I'm trying to download again to test if we can compile correctly now.
+
+Copied PRODUCT Files from Centosx64 node.
