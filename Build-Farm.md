@@ -35,3 +35,5 @@ Ubuntu 14.04: Getting Failed everywhere. Reading logs to find the erros.
 Found some errors in Ubuntu-Port's buildDDS.log and buildEclipse.log, they have problems uncompressing the .tar.gz and .zip files, maybe they didn't downloaded well.
 
 Copied Eclipse and OpenDDS Files from Centosx64 node.
+
+In Centos x32 Found some errors in buildOpenSpliceDDS.log, buildPyModules.log
