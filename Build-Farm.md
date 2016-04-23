@@ -3,7 +3,7 @@
 http://buildfarm.csrg.cl:8080/
 SO: Centos 6.6 (64 bits)
 
-*Three Slaves:
+* Three Slaves:
   * Centos 6.6 (64 bits)
   * Centos 6.6 (32 bits)
   * Ubuntu 14.04 (64 bits)
