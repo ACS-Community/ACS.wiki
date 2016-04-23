@@ -1,7 +1,6 @@
 ## Build Farm Architecture
 * Jenkins Master: 
-http://buildfarm.csrg.cl:8080/
-SO: Centos 6.6 (64 bits)
+http://buildfarm.csrg.cl:8080/ (SO: Centos 6.6 (64 bits))
 
 * Three Slaves:
   * Centos 6.6 (64 bits)
