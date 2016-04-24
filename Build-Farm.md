@@ -40,5 +40,5 @@ In Centos x32 Found some errors in buildOpenSpliceDDS.log, buildPyModules.log
 
 **UPDATE:**
 
-**[3:00 am  23/04/2016] **
+**[3:00 am  23/04/2016]**
 Ubuntu-port have problems with maven, when I use mvn --version without the enviroment variables (.bash_profile.acs) there's no problem, but when I load the enviroment variables I cant access to mvn, the easiest way to fix this, is to _unset M2_HOME_
