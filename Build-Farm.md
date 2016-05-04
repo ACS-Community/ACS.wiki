@@ -44,4 +44,4 @@ In Centos x32 Found some errors in buildOpenSpliceDDS.log, buildPyModules.log
 Ubuntu-port have problems with maven, when I use mvn --version without the enviroment variables (.bash_profile.acs) there's no problem, but when I load the enviroment variables I cant access to mvn, the easiest way to fix this, is to _unset M2_HOME_
 
 ### 04/05/2016
-Editing Makefile to not compile gmp in Ubuntu. (Have to install manually libgmp3-dev with apt-get). 
+Editing Makefile to not compile gmp in Ubuntu. 
