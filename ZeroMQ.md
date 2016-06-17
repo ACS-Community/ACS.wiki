@@ -41,12 +41,12 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 | ------------- |:-------------:| -----:|
 | Read documentation of the requirements for this project | Week 0 | :ok: |
 | Become familiar with ZeroMQ framework | Week 1 | :ok: |
-| Compare ZeroMQ and Notify Service interfaces | Week 2 | :hourglass_flowing_sand: |
-| Prototype design | Week 3 | :negative_squared_cross_mark: |
-| Implementation of ZeroMQ as test | Week 5 | :negative_squared_cross_mark: |
-| ZeroMQ integrated into the build system | week 8 | :negative_squared_cross_mark: |
-| Tests | Week 10 | :negative_squared_cross_mark: |
-| Write the thesis and Presentation | Week 12 | :negative_squared_cross_mark: 
+| Compare ZeroMQ and Notify Service interfaces | Week 2 | :ok: |
+| Prototype design | Week 4 | :ok: |
+| Implementation of ZeroMQ as test | Week 6 | :hourglass_flowing_sand: |
+| ZeroMQ integrated into the build system | week 9 | :negative_squared_cross_mark: |
+| Tests | Week 11 | :negative_squared_cross_mark: |
+| Write the thesis and Presentation | Week 14 | :negative_squared_cross_mark: 
 
 ### Notes
 #### ZeroMQ
