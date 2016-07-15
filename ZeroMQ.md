@@ -43,8 +43,8 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 | Become familiar with ZeroMQ framework | Week 1 | :ok: |
 | Compare ZeroMQ and Notify Service interfaces | Week 2 | :ok: |
 | Prototype design | Week 4 | :ok: |
-| Implementation of ZeroMQ as test | Week 6 | :hourglass_flowing_sand: |
-| ZeroMQ integrated into the build system | Week 9 | :negative_squared_cross_mark: |
+| Implementation of ZeroMQ as test | Week 6 | :ok: |
+| ZeroMQ integrated into the build system | Week 9 | :hourglass_flowing_sand: |
 | Tests | Week 11 | :negative_squared_cross_mark: |
 | Write the thesis and Presentation | Week 14 | :negative_squared_cross_mark: 
 
@@ -64,7 +64,6 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 * One subscriber can be connected to many publishers.
 * Recomendation: sub socket starts first and then the pub socket
 
-
 ### Worklogs
 #### 2016-04-04
 * Read Documentation of the ZeroMQ
@@ -81,7 +80,7 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 
 #### 2016-04-11
 * Study SOCKET API
-* Compile ACS on Ubuntu 
+* Compile ACS on Ubuntu
 
 #### 2016-04-12
 * Study Messaging Patterns
@@ -93,8 +92,7 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 * Study Advanced Pub-Sub Patterns
 
 ### Next
-* Mapping and Pub-Sub Model
-* Requeriments Notification Channel for 0MQ
+* ZeroMQ into ACS
 * IDL files to 0MQ ?
 
 ### Interesting links:
