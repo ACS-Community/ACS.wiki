@@ -1,6 +1,6 @@
 ## Build Farm Architecture
 * Jenkins Master: 
-http://buildfarm.csrg.cl:8080/ (SO: Centos 6.6 (64 bits))
+http://buildfarm.csrg.cl (SO: Centos 6.6 (64 bits))
 
 * Three Slaves:
   * Centos 6.6 (64 bits)
@@ -48,3 +48,9 @@ Editing Makefile to not compile gmp in Ubuntu. And download-products to download
 
 ### 05/05/2016
 Configured Rsync to nodes and Mirror.
+
+### 20/08/2016
+Merging Ubuntu-port to master, replacing gtar to tar. 
+
+### 05/09/2016
+Ubuntu-port compiling and merged with Master. Changed buildfarm to http port, added reference to compressed products.
