@@ -16,7 +16,7 @@ One of the services offered is the ACS Notification Channel based on CORBA Notif
 
 
 ### Introduction
-The ALMA is a major collaboration effort between European (ESO), North American (NRAO) and East Asian countries (NAOJ), under operations on the Chilean Chajnantor plateau, at 5.000 meters of altitude. Currently, it is the largest radio-telescope on Earth, it has 66 antennas of 12-meter and 7-meter diameter, distributed over a wide extension, with up to 16 kilometers of baseline separation. ALMA has three types of 12-meters antennas: Vertex, Alcatel and Mitsubishi. The LLAMA Observatory is composed by a single-dish 12 m Nasmyth optics antenna with VLBI capability which is under construction in the Puna de Atacama desert in the Province of Salta (Argentina). The primary mirror accuracy will allow to observe from 40 GHz up to 900 GHz. LLAMA is currently in its very early stage of construction, hence real hardware has not been delivered yet. The antenna to be used in LLAMA strongly resembles the ALMA Vertex antenna currently used, plus some modifications specially done for LLAMA regarding the type of science LLAMA wants to achieve.
+The ALMA is a major collaboration effort between European (ESO), North American (NRAO) and East Asian countries (NAOJ), under operations on the Chilean Chajnantor plateau, at 5.000 meters of altitude. Currently, it is the largest radio-telescope on Earth, it has 66 antennas of 12-meter and 7-meter diameter, distributed over a wide extension, with up to 16 kilometers of baseline separation. ALMA has three types of 12-meters antennas: Vertex, Alcatel and Mitsubishi. 
 
 ALMA Software uses ACS as its main framework. ACS provides a software infrastructure common to all partners and consists of a documented collection of common patterns in and of components, which implement those patterns. The heart of ACS is based on a distributed component model, with ACS components implemented as CORBA objects in any of the supported programming languages. The teams responsible for the control system's development use ACS Components as the basis for control high level entities and for the implementation of devices such as an antenna mount control. ACS provides common CORBA-based services such as logging, error and alarm management, configuration database and lifecycle management.
 
@@ -64,6 +64,9 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 * One subscriber can be connected to many publishers.
 * Recomendation: sub socket starts first and then the pub socket
 
+### GIT
+http://github.com/diegorz/ZeroMQ-ACS
+
 ### Worklogs
 #### 2016-04-04
 * Read Documentation of the ZeroMQ
@@ -93,7 +96,6 @@ For both performance and features, it may be an advantage for ACS to use ZeroMQ 
 
 ### Next
 * ZeroMQ into ACS
-* IDL files to 0MQ ?
 
 ### Interesting links:
 * https://github.com/ACS-Community/ACS/issues/6 (Issue on ACS-Community)
