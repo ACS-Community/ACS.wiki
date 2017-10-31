@@ -60,3 +60,5 @@ Changed Buildfarm completely
 * For now is running everyday to see if we get some fail builds, this will continue for a month and then go back to Pull each day and build if necessary.
 
 For Centos 7 we need to make some changes (added in the build script) because we are not getting the libraries .a, but the rest of the build is using the .so files. 
+
+We also are trying to build our branch with the merges of the community branch and the ACS git (https://github.com/csrg-utfsm/acscb) but we have some missing files to build cdb_rdb.
