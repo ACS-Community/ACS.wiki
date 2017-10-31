@@ -1,12 +1,10 @@
 ## Build Farm Architecture
 * Jenkins Master: 
-http://buildfarm.csrg.cl (SO: Centos 6.6 (64 bits))
+https://jenkins.csrg.cl (SO: Centos 7.3 (64 bits))
 
-* Three Slaves:
-  * Centos 6.6 (64 bits)
-  * Centos 6.6 (32 bits)
-  * Ubuntu 14.04 (64 bits)
-
+* Building on Docker Containers:
+  * Centos 6.9 (64 bits)
+  * Centos 7.3 (64 bits)
 
 ## Worklogs
 ### 08/04/2016
@@ -54,3 +52,11 @@ Merging Ubuntu-port to master, replacing gtar to tar.
 
 ### 05/09/2016
 Ubuntu-port compiling and merged with Master. Changed buildfarm to http port, added reference to compressed products.
+
+### 31/10/2017
+Changed Buildfarm completely 
+* Using Docker Containers instead of Slave-Nodes, this uses a lot less resources.
+* Divide the build in two parts, first build the ExtProds and then if successfull build ACSSW.
+* For now is running everyday to see if we get some fail builds, this will continue for a month and then go back to Pull each day and build if necessary.
+
+For Centos 7 we need to make some changes (added in the build script) because we are not getting the libraries .a, but the rest of the build is using the .so files. 
