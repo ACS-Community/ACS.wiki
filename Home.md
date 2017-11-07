@@ -12,7 +12,9 @@
 - [Git User Guide](Git-User-Guide)
 
 #### Community maintained services and resources
-ACS master build status: [![Build Status](http://lc-ip92.inf.utfsm.cl/buildStatus/icon?job=ACS)](http://lc-ip92.inf.utfsm.cl/job/ACS/)
+ACS master build status: **Centos 6** [![Build Status](http://jenkins.csrg.cl/job/ACS-Community/job/Centos_6/job/ACS/badge/icon)](http://jenkins.csrg.cl/job/ACS-Community/job/Centos_6/job/ACS/)  **Centos 7** [![Build Status](http://jenkins.csrg.cl/job/ACS-Community/job/Centos_7/job/ACS/badge/icon)](http://jenkins.csrg.cl/job/ACS-Community/job/Centos_7/job/ACS/)
+
+
 
 - [Official Source Code](https://github.com/ACS-Community/ACS)
 - [Official Binaries](Official Binaries)
