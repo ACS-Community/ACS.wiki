@@ -26,3 +26,6 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Modify the storage namespace to accept data from multiple ACS installations
 4. **Bonus**: Replace the storage based on files by storage based on influx DB.
     * Write a custom plugin for apache ActiveMQ to write to influx. 
+
+## Progress report
+[Week 1](ACS-MQTT-week1)
