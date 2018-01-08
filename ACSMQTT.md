@@ -1,0 +1,28 @@
+# MQTT integration with ACS monitoring system
+
+The ALMA Common Software (ACS) provides the infrastructure to get values from monitoring points, using the **BAsic Control Interface ([BACI](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/ACS_Basic_Control_Interface_Specification.pdf))** specification, which defines a special kind of drivers called **DevIO**.
+
+A special DevIO was developed to read and write from MQTT channels (paste link here), although it has been not completely tested, it can provide access to read and write from devices using the MQTT protocol to publish data.
+
+ACS also provides a mechanism to get the data from the BACI properties. The **Monitor Collector** and the **Blobber** were implemented as part of this infrastructure to collect data from the monitoring points and then publish the data into a storage respectively.
+
+ALMA has implemented a plugin at Blobber level to push data into a **ActiveMQ** instance, then a piece a software reads from activeMQ channels and write the data into text files in a filesystem.
+
+## Goal
+Replicate the monitoring software deployment in a controlled test environment, this shall include integration with MQTT through the BACI DevIO implemntation.
+
+### Particular Objectives
+1. Prepare MQTT installation in a standard environment (CentOS 7)
+    * Install [mosquitto MQTT broker](https://mosquitto.org/)
+    * Install [Paho C++](https://www.eclipse.org/paho/clients/cpp/) client
+    * **Bonus:** Prepare a RPM for each package
+2. Setup ACS deployment to read from a remote mosqitto broker (outside of ALMA network)
+    * Write Baci properties to read from mosquitto using the custom DevIO
+    * Setup a CDB (based on XML) to deploy the baci properties and their monitor collector and monitor controller and blobbers.
+    * Re-use the ALMA's blobber plugin to push data from blobbers to ActiveMQ
+       * Make this plugin available for community usage.
+3. Setup a deployment to read from the baci properties deployed in the previous step and store the date in data filed
+    * Install software infrastructure used in ALMA monitoring system in prototype environment
+    * Modify the storage namespace to accept data from multiple ACS installations
+4. **Bonus**: Replace the storage based on files by storage based on influx DB.
+    * Write a custom plugin for apache ActiveMQ to write to influx. 
