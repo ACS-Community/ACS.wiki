@@ -16,7 +16,7 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Install [mosquitto MQTT broker](https://mosquitto.org/)
     * Install [Paho C++](https://www.eclipse.org/paho/clients/cpp/) client
     * **Bonus:** Prepare a RPM for each package
-2. Setup ACS deployment to read from a remote mosqitto broker (outside of ALMA network)
+2. Setup ACS deployment to read from a remote mosquitto broker (outside of ALMA network)
     * Write Baci properties to read from mosquitto using the custom DevIO
     * Setup a CDB (based on XML) to deploy the baci properties and their monitor collector and monitor controller and blobbers.
     * Re-use the ALMA's blobber plugin to push data from blobbers to ActiveMQ
@@ -29,3 +29,8 @@ Replicate the monitoring software deployment in a controlled test environment, t
 
 ## Progress report
 #### Week 1
+    * Installation of Mosquitto MQTT Broker and client Paho c ++ in standard ACS environment (Centos 7)
+    * Additionally installed in a standard environment in Centos 6.8
+    * Configuration of the ACS environment (INTROOT, and others)
+    * Development ACS component to read data from mosquito broker and save them in predefined BACIs properties (only local broker at the moment)
+    * Working on write functionality for the component
