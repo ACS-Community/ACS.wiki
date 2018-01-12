@@ -33,4 +33,6 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Additionally installed in a standard environment in Centos 6.8
     * Configuration of the ACS environment (INTROOT, and others)
     * Development ACS component to read data from mosquito broker and save them in predefined BACIs properties (only local broker at the moment)
-    * Working on write functionality for the component
+    * Added basic channel for writing in SensorTag component
+    * Local installation for ActiveMQ testing
+    * Installation activemq-cpp library and test of examples codes simple_proder and   simple_async_consumer
