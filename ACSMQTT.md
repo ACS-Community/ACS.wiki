@@ -35,4 +35,4 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Development ACS component to read data from mosquito broker and save them in predefined BACIs properties (only local broker at the moment)
     * Added basic channel for writing in SensorTag component
     * Local installation for ActiveMQ testing
-    * Installation activemq-cpp library and test of examples codes simple_proder and   simple_async_consumer
+    * Installation activemq-cpp library and test of examples codes simple_proder and simple_async_consumer
