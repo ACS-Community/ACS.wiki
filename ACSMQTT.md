@@ -36,3 +36,5 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Added basic channel for writing in SensorTag component
     * Local installation for ActiveMQ testing
     * Installation activemq-cpp library and test of examples codes simple_producer and simple_async_consumer
+#### Week 2
+###### 15/01/2018
