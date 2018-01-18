@@ -38,4 +38,5 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Installation activemq-cpp library and test of examples codes simple_producer and simple_async_consumer
 #### Week 2
     * Try to understand collector, controller and blobber
+    * CDB configuration for collector, controller and blobber
 
