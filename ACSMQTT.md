@@ -39,4 +39,5 @@ Replicate the monitoring software deployment in a controlled test environment, t
 #### Week 2
     * Try to understand collector, controller and blobber
     * CDB configuration for collector, controller and blobber
+    * Test remote mqtt brokker
 
