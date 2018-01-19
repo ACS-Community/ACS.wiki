@@ -2,7 +2,7 @@
 
 The ALMA Common Software (ACS) provides the infrastructure to get values from monitoring points, using the **BAsic Control Interface ([BACI](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/ACS_Basic_Control_Interface_Specification.pdf))** specification, which defines a special kind of drivers called **DevIO**.
 
-A special DevIO was developed to read and write from MQTT channels (paste link here), although it has been not completely tested, it can provide access to read and write from devices using the MQTT protocol to publish data.
+A special DevIO was developed to read and write from MQTT channels ([link here](https://github.com/sebaufro/mqtt.devio.acs)), although it has been not completely tested, it can provide access to read and write from devices using the MQTT protocol to publish data.
 
 ACS also provides a mechanism to get the data from the BACI properties. The **Monitor Collector** and the **Blobber** were implemented as part of this infrastructure to collect data from the monitoring points and then publish the data into a storage respectively.
 
@@ -39,5 +39,6 @@ Replicate the monitoring software deployment in a controlled test environment, t
 #### Week 2
     * Try to understand collector, controller and blobber
     * CDB configuration for collector, controller and blobber
-    * Test remote mqtt brokker
+    * Test remote mqtt broker
+    * Read broker address from CDB
 
