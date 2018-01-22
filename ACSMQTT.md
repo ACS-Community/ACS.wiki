@@ -41,4 +41,5 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * CDB configuration for collector, controller and blobber
     * Test remote mqtt broker
     * Read broker address from CDB
-
+#### Week 2
+    * Join test collector, controller and blobber for SensorTag component.
