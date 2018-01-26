@@ -41,5 +41,10 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * CDB configuration for collector, controller and blobber
     * Test remote mqtt broker
     * Read broker address from CDB
-#### Week 2
+#### Week 3
     * Join test collector, controller and blobber for SensorTag component.
+    * Identification dependencies of BlobberPluginAlmaImpl
+    * Remove all innecesary code from archive
+    * Compilation and test for BlobberPluginAlmaImpl
+    * Test for remote activemq server
+    * Local installation of InfluxDB
