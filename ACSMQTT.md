@@ -48,3 +48,9 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Compilation and test for BlobberPluginAlmaImpl
     * Test for remote activemq server
     * Local installation of InfluxDB
+#### Week 4
+    * Test with python for send data to influxDB.
+    * Join test collector, controller and blobber for SensorTag component in remote activemq server with properties.config archive.
+    * Install and configure influxdb in a VM
+    * Try to compile WS Monitoring (three modules failed)
+    * Try to compile ICD to solve WS Monitoring dependencies (Many modules failed, but when compiling again WS Monitoring only one module fail)
