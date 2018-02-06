@@ -54,3 +54,7 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Install and configure influxdb in a VM
     * Try to compile WS Monitoring (three modules failed)
     * Try to compile ICD to solve WS Monitoring dependencies (Many modules failed, but when compiling again WS Monitoring only one module fail)
+
+#### Week 4
+    * Successful compilation of WS Monitoring (you need to install libmemcached-devel) 
+    * Added class in BlobberPluginAlmaImpl to put data directly in remote influxdb 
