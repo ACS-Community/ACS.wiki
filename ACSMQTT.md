@@ -58,3 +58,4 @@ Replicate the monitoring software deployment in a controlled test environment, t
 #### Week 4
     * Successful compilation of WS Monitoring (you need to install libmemcached-devel) 
     * Added class in BlobberPluginAlmaImpl to put data directly in remote influxdb 
+    * Run TMCDistributor and testing of the whole process
