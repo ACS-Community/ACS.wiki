@@ -55,7 +55,16 @@ Replicate the monitoring software deployment in a controlled test environment, t
     * Try to compile WS Monitoring (three modules failed)
     * Try to compile ICD to solve WS Monitoring dependencies (Many modules failed, but when compiling again WS Monitoring only one module fail)
 
-#### Week 4
+#### Week 5
     * Successful compilation of WS Monitoring (you need to install libmemcached-devel) 
     * Added class in BlobberPluginAlmaImpl to put data directly in remote influxdb 
     * Run TMCDistributor and testing of the whole process
+
+#### Week 6
+    * Some modifications code, (the installation is now in $ INTROOT, modified spring library, etc)
+    * Try to understand TMCTArchiver
+    * Modify the storage namespace to accept data from multiple ACS installations
+    * Run TMCDistributor and testing of the whole process with two ACS installations
+
+#### Week 7
+    * Added custom plugin to write to influxdb
